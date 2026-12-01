@@ -7,7 +7,7 @@ Machine-readable entry points for automated consumers of this dataset.
 - Total repositories: 559
 - Categories: 51
 - Category groups: 9
-- Total stars: 8,679,896
+- Total stars: 8,685,467
 - Health UNKNOWN: 559
 
 ## Categories
@@ -76,53 +76,53 @@ Machine-readable entry points for automated consumers of this dataset.
 
 | Repository | Score | Stars | Category | Group |
 |---|---:|---:|---|---|
-| [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 0 | 566,494 | Uncategorized | Uncategorized |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 0 | 545,207 | Uncategorized | Uncategorized |
-| [public-apis/public-apis](https://github.com/public-apis/public-apis) | 0 | 502,179 | Python | Programming Languages |
-| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 0 | 341,874 | Cloud | Infrastructure |
-| [vinta/awesome-python](https://github.com/vinta/awesome-python) | 0 | 338,083 | Python | Programming Languages |
-| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 0 | 262,514 | Search | Data |
-| [ossu/computer-science](https://github.com/ossu/computer-science) | 0 | 211,697 | Web Development | Development |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 0 | 196,821 | Go | Programming Languages |
-| [521xueweihan/hellogithub](https://github.com/521xueweihan/hellogithub) | 0 | 192,091 | Python | Programming Languages |
-| [f/prompts.chat](https://github.com/f/prompts.chat) | 0 | 178,929 | LLM | AI |
-| [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 0 | 144,491 | Web Development | Development |
-| [voltagent/awesome-design-md](https://github.com/voltagent/awesome-design-md) | 0 | 129,893 | Uncategorized | Uncategorized |
-| [chalarangelo/30-seconds-of-code](https://github.com/chalarangelo/30-seconds-of-code) | 0 | 129,642 | JavaScript | Programming Languages |
-| [hack-with-github/awesome-hacking](https://github.com/hack-with-github/awesome-hacking) | 0 | 126,971 | Android | Mobile |
-| [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 0 | 119,889 | Search | Data |
-| [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) | 0 | 111,983 | CLI | Development |
-| [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) | 0 | 94,910 | Java | Programming Languages |
-| [mungell/awesome-for-beginners](https://github.com/mungell/awesome-for-beginners) | 0 | 91,938 | Uncategorized | Uncategorized |
-| [dopplerhq/awesome-interview-questions](https://github.com/dopplerhq/awesome-interview-questions) | 0 | 85,828 | Android | Mobile |
-| [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) | 0 | 76,127 | Machine Learning | AI |
-| [enaqx/awesome-react](https://github.com/enaqx/awesome-react) | 0 | 75,448 | Web Development | Development |
-| [thedaviddias/front-end-checklist](https://github.com/thedaviddias/front-end-checklist) | 0 | 74,888 | Agents | AI |
-| [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) | 0 | 74,703 | C | Programming Languages |
-| [prakhar1989/awesome-courses](https://github.com/prakhar1989/awesome-courses) | 0 | 73,268 | Uncategorized | Uncategorized |
-| [sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs) | 0 | 67,675 | JavaScript | Programming Languages |
-| [solido/awesome-flutter](https://github.com/solido/awesome-flutter) | 0 | 62,080 | Mobile Development | Development |
-| [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) | 0 | 60,935 | Rust | Programming Languages |
-| [tiimgreen/github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) | 0 | 60,692 | Uncategorized | Uncategorized |
-| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 0 | 59,088 | Agents | AI |
-| [wasabeef/awesome-android-ui](https://github.com/wasabeef/awesome-android-ui) | 0 | 58,739 | Android | Mobile |
-| [vsouza/awesome-ios](https://github.com/vsouza/awesome-ios) | 0 | 54,158 | iOS | Mobile |
-| [voltagent/awesome-openclaw-skills](https://github.com/voltagent/awesome-openclaw-skills) | 0 | 54,055 | Agents | AI |
-| [dkhamsing/open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) | 0 | 53,557 | Web Development | Development |
-| [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) | 0 | 51,617 | iOS | Mobile |
-| [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) | 0 | 51,352 | Python | Programming Languages |
-| [dovamir/awesome-design-patterns](https://github.com/dovamir/awesome-design-patterns) | 0 | 49,954 | Cloud | Infrastructure |
-| [akullpp/awesome-java](https://github.com/akullpp/awesome-java) | 0 | 49,676 | Java | Programming Languages |
-| [brillout/awesome-react-components](https://github.com/brillout/awesome-react-components) | 0 | 49,000 | Web Development | Development |
-| [dypsilon/frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks) | 0 | 47,946 | Web Development | Development |
-| [docker/awesome-compose](https://github.com/docker/awesome-compose) | 0 | 46,793 | Web Development | Development |
-| [dataexpert-io/data-engineer-handbook](https://github.com/dataexpert-io/data-engineer-handbook) | 0 | 45,331 | Data Engineering | Data |
-| [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) | 0 | 43,677 | Web Development | Development |
-| [goabstract/awesome-design-tools](https://github.com/goabstract/awesome-design-tools) | 0 | 42,074 | JavaScript | Programming Languages |
-| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 0 | 41,684 | Agents | AI |
-| [patrickjs/awesome-cursorrules](https://github.com/patrickjs/awesome-cursorrules) | 0 | 41,203 | JavaScript | Programming Languages |
-| [deepseek-ai/awesome-deepseek-integration](https://github.com/deepseek-ai/awesome-deepseek-integration) | 0 | 40,085 | Uncategorized | Uncategorized |
-| [alebcay/awesome-shell](https://github.com/alebcay/awesome-shell) | 0 | 38,046 | CLI | Development |
-| [ashishpatel26/500-ai-machine-learning-deep-learning-computer-vision-nlp-projects-with-code](https://github.com/ashishpatel26/500-ai-machine-learning-deep-learning-computer-vision-nlp-projects-with-code) | 0 | 37,954 | Computer Vision | AI |
-| [voltagent/awesome-agent-skills](https://github.com/voltagent/awesome-agent-skills) | 0 | 37,661 | Agents | AI |
-| [veggiemonk/awesome-docker](https://github.com/veggiemonk/awesome-docker) | 0 | 37,316 | Docker | Infrastructure |
+| [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 0 | 566,777 | Uncategorized | Uncategorized |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 0 | 545,914 | Uncategorized | Uncategorized |
+| [public-apis/public-apis](https://github.com/public-apis/public-apis) | 0 | 502,423 | Python | Programming Languages |
+| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 0 | 342,277 | Cloud | Infrastructure |
+| [vinta/awesome-python](https://github.com/vinta/awesome-python) | 0 | 338,378 | Python | Programming Languages |
+| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 0 | 262,844 | Search | Data |
+| [ossu/computer-science](https://github.com/ossu/computer-science) | 0 | 211,735 | Web Development | Development |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 0 | 197,054 | Go | Programming Languages |
+| [521xueweihan/hellogithub](https://github.com/521xueweihan/hellogithub) | 0 | 192,382 | Python | Programming Languages |
+| [f/prompts.chat](https://github.com/f/prompts.chat) | 0 | 179,032 | LLM | AI |
+| [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 0 | 144,591 | Web Development | Development |
+| [voltagent/awesome-design-md](https://github.com/voltagent/awesome-design-md) | 0 | 130,206 | Uncategorized | Uncategorized |
+| [chalarangelo/30-seconds-of-code](https://github.com/chalarangelo/30-seconds-of-code) | 0 | 129,651 | JavaScript | Programming Languages |
+| [hack-with-github/awesome-hacking](https://github.com/hack-with-github/awesome-hacking) | 0 | 127,105 | Android | Mobile |
+| [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 0 | 119,999 | Search | Data |
+| [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) | 0 | 112,029 | CLI | Development |
+| [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) | 0 | 94,911 | Java | Programming Languages |
+| [mungell/awesome-for-beginners](https://github.com/mungell/awesome-for-beginners) | 0 | 91,994 | Uncategorized | Uncategorized |
+| [dopplerhq/awesome-interview-questions](https://github.com/dopplerhq/awesome-interview-questions) | 0 | 85,848 | Android | Mobile |
+| [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) | 0 | 76,156 | Machine Learning | AI |
+| [enaqx/awesome-react](https://github.com/enaqx/awesome-react) | 0 | 75,455 | Web Development | Development |
+| [thedaviddias/front-end-checklist](https://github.com/thedaviddias/front-end-checklist) | 0 | 74,904 | Agents | AI |
+| [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) | 0 | 74,724 | C | Programming Languages |
+| [prakhar1989/awesome-courses](https://github.com/prakhar1989/awesome-courses) | 0 | 73,308 | Uncategorized | Uncategorized |
+| [sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs) | 0 | 67,689 | JavaScript | Programming Languages |
+| [solido/awesome-flutter](https://github.com/solido/awesome-flutter) | 0 | 62,088 | Mobile Development | Development |
+| [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) | 0 | 60,986 | Rust | Programming Languages |
+| [tiimgreen/github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) | 0 | 60,729 | Uncategorized | Uncategorized |
+| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 0 | 59,177 | Agents | AI |
+| [wasabeef/awesome-android-ui](https://github.com/wasabeef/awesome-android-ui) | 0 | 58,757 | Android | Mobile |
+| [vsouza/awesome-ios](https://github.com/vsouza/awesome-ios) | 0 | 54,167 | iOS | Mobile |
+| [voltagent/awesome-openclaw-skills](https://github.com/voltagent/awesome-openclaw-skills) | 0 | 54,070 | Agents | AI |
+| [dkhamsing/open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) | 0 | 53,583 | Web Development | Development |
+| [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) | 0 | 51,635 | iOS | Mobile |
+| [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) | 0 | 51,392 | Python | Programming Languages |
+| [dovamir/awesome-design-patterns](https://github.com/dovamir/awesome-design-patterns) | 0 | 49,964 | Cloud | Infrastructure |
+| [akullpp/awesome-java](https://github.com/akullpp/awesome-java) | 0 | 49,682 | Java | Programming Languages |
+| [brillout/awesome-react-components](https://github.com/brillout/awesome-react-components) | 0 | 49,001 | Web Development | Development |
+| [dypsilon/frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks) | 0 | 47,956 | Web Development | Development |
+| [docker/awesome-compose](https://github.com/docker/awesome-compose) | 0 | 46,796 | Web Development | Development |
+| [dataexpert-io/data-engineer-handbook](https://github.com/dataexpert-io/data-engineer-handbook) | 0 | 45,345 | Data Engineering | Data |
+| [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) | 0 | 43,686 | Web Development | Development |
+| [goabstract/awesome-design-tools](https://github.com/goabstract/awesome-design-tools) | 0 | 42,088 | JavaScript | Programming Languages |
+| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 0 | 41,743 | Agents | AI |
+| [patrickjs/awesome-cursorrules](https://github.com/patrickjs/awesome-cursorrules) | 0 | 41,207 | JavaScript | Programming Languages |
+| [deepseek-ai/awesome-deepseek-integration](https://github.com/deepseek-ai/awesome-deepseek-integration) | 0 | 40,093 | Uncategorized | Uncategorized |
+| [alebcay/awesome-shell](https://github.com/alebcay/awesome-shell) | 0 | 38,055 | CLI | Development |
+| [ashishpatel26/500-ai-machine-learning-deep-learning-computer-vision-nlp-projects-with-code](https://github.com/ashishpatel26/500-ai-machine-learning-deep-learning-computer-vision-nlp-projects-with-code) | 0 | 37,959 | Computer Vision | AI |
+| [voltagent/awesome-agent-skills](https://github.com/voltagent/awesome-agent-skills) | 0 | 37,696 | Agents | AI |
+| [veggiemonk/awesome-docker](https://github.com/veggiemonk/awesome-docker) | 0 | 37,325 | Docker | Infrastructure |
