@@ -2,7 +2,7 @@
 
 > Curated index of awesome GitHub repositories for the NRE Lab knowledge base.
 
-Generated: 2026-12-05T11:08:09Z
+Generated: 2026-12-06T10:50:32Z
 
 Total repositories: 559
 
@@ -307,8 +307,8 @@ Total repositories: 559
 - [ritikpatni/front-end-web-development-resources](https://github.com/ritikpatni/front-end-web-development-resources): This repository contains content which will be helpful in your journey as a front-end Web Developer
 - [allthingssmitty/must-watch-css](https://github.com/allthingssmitty/must-watch-css): CSS talks you have to see covering CSS Grid, flexbox, custom variables, performance, frameworks, tooling, and more! 📺
 - [ayushparikh-code/web-dev-mini-projects](https://github.com/ayushparikh-code/web-dev-mini-projects): The repository contains the list of awesome✨ & cool web development beginner-friendly✌️ projects!
-- [dylan-israel/ultimate-coding-resources](https://github.com/dylan-israel/ultimate-coding-resources): A collection of the best resources for programming, web development, computer science and more.
 - [liyupi/free-programming-resources](https://github.com/liyupi/free-programming-resources): 2026 年最新的免费编程资源大全，持续更新！🔥 覆盖各种语言和方向（Java / Python / C++ / JavaScript / TypeScript / Golang / 前端 / 后端 / AI大模型应用开发 / AI Agent开发等）的学习路线、零基础入门教程、项目实战教程、经典编程书籍、面试题合集、求职经验分享、简历模板、开源项目推荐、开发工具推荐、实用技术资源等，对程序员和计算机专业学生非常有帮助！⭐️ 学编程，先收藏这个仓库！
+- [dylan-israel/ultimate-coding-resources](https://github.com/dylan-israel/ultimate-coding-resources): A collection of the best resources for programming, web development, computer science and more.
 - [zhashkevych/awesome-backend](https://github.com/zhashkevych/awesome-backend): 🚀 A curated and opinionated list of resources (English & Russian) for Backend developers | Структурированный список ресурсов для изучения Backend разработки
 - [codingknite/frontend-development](https://github.com/codingknite/frontend-development): A curated list of resources for Frontend  development
 - [zualex/devmap](https://github.com/zualex/devmap): Карта развития веб-разработчика
@@ -587,8 +587,8 @@ Total repositories: 559
 - [gbdev/awesome-gbdev](https://github.com/gbdev/awesome-gbdev): A curated list of Game Boy development resources such as tools, docs, emulators, related projects and open-source ROMs.
 - [ayushparikh-code/web-dev-mini-projects](https://github.com/ayushparikh-code/web-dev-mini-projects): The repository contains the list of awesome✨ & cool web development beginner-friendly✌️ projects!
 - [wmariuss/awesome-devops](https://github.com/wmariuss/awesome-devops): A curated list of awesome DevOps platforms, tools, practices and resources
-- [dylan-israel/ultimate-coding-resources](https://github.com/dylan-israel/ultimate-coding-resources): A collection of the best resources for programming, web development, computer science and more.
 - [liyupi/free-programming-resources](https://github.com/liyupi/free-programming-resources): 2026 年最新的免费编程资源大全，持续更新！🔥 覆盖各种语言和方向（Java / Python / C++ / JavaScript / TypeScript / Golang / 前端 / 后端 / AI大模型应用开发 / AI Agent开发等）的学习路线、零基础入门教程、项目实战教程、经典编程书籍、面试题合集、求职经验分享、简历模板、开源项目推荐、开发工具推荐、实用技术资源等，对程序员和计算机专业学生非常有帮助！⭐️ 学编程，先收藏这个仓库！
+- [dylan-israel/ultimate-coding-resources](https://github.com/dylan-israel/ultimate-coding-resources): A collection of the best resources for programming, web development, computer science and more.
 - [pawelborkar/awesome-repos](https://github.com/pawelborkar/awesome-repos): A curated list of GitHub Repositories full of FREE Resources.
 - [huyingjie/checklist-checklist](https://github.com/huyingjie/checklist-checklist): 🌈  A Curated List of Checklists ✔︎✔︎
 - [tgrpg/awesome-telegram](https://github.com/tgrpg/awesome-telegram): Awesome Telegram channels, groups & bots — a curated, daily-updated list (中文 & English) from tgbox.cc | 电报频道、群组、机器人导航合集
@@ -650,7 +650,6 @@ Total repositories: 559
 - [likedan/awesome-coreml-models](https://github.com/likedan/awesome-coreml-models): Largest list of models for Core ML (for iOS 11+)
 - [ikaijua/awesome-aitools](https://github.com/ikaijua/awesome-aitools): This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!
 - [instillai/deep-learning-roadmap](https://github.com/instillai/deep-learning-roadmap): :satellite: All You Need to Know About Deep Learning - A kick-starter
-- [jekil/awesome-hacking](https://github.com/jekil/awesome-hacking): Awesome hacking is an awesome collection of hacking tools.
 - [toolleeo/awesome-cli-apps-in-a-csv](https://github.com/toolleeo/awesome-cli-apps-in-a-csv): The largest Awesome Curated list of command line programs (CLI/TUI) with source data organized into CSV files
 - [pavelgrigoryevds/awesome-data-analysis](https://github.com/pavelgrigoryevds/awesome-data-analysis): 🚀 500+ curated resources for Data Analysis & Data Science: Python, SQL, Statistics, ML, AI, Visualization, Cheatsheets, Roadmaps, Interview Prep. For beginners and experts.
 - [prat011/awesome-llm-skills](https://github.com/prat011/awesome-llm-skills): A curated list of awesome LLM and AI Agent Skills, resources and tools for customising AI Agent workflows - that works with Claude Code, Codex, Gemini CLI and your custom AI Agents
@@ -878,8 +877,8 @@ Total repositories: 559
 - [kuchin/awesome-cto](https://github.com/kuchin/awesome-cto): A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups
 - [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php): A curated list of amazingly awesome PHP libraries, resources and shiny things.
 - [abhisheknaiidu/awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme): 😎 A curated list of awesome GitHub Profile which updates in real time
-- [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases): A community collection of OpenClaw use cases for making life easier.
 - [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint): :scream: A curated list of amazingly awesome OSINT
+- [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases): A community collection of OpenClaw use cases for making life easier.
 - [imdazui/tvlist-awesome-m3u-m3u8](https://github.com/imdazui/tvlist-awesome-m3u-m3u8): 直播源相关资源汇总 📺 💯 IPTV、M3U —— 勤洗手、戴口罩，祝愿所有人百毒不侵
 - [posquit0/awesome-cv](https://github.com/posquit0/awesome-cv): :page_facing_up: Awesome CV is LaTeX template for your outstanding job application
 - [kdeldycke/awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood): 😱 Falsehoods Programmers Believe in
@@ -1009,9 +1008,9 @@ Total repositories: 559
 - [uhub/awesome-coq](https://github.com/uhub/awesome-coq): A curated list of awesome Coq frameworks, libraries and software.
 - [robodonut/awesome-spatial](https://github.com/robodonut/awesome-spatial): A list of awesome spatial repositories.
 - [edt-community/awesome-digital-twins](https://github.com/edt-community/awesome-digital-twins): Curated repository of awesome Digital Twin resources
+- [victordedomenico/awesome-altstore](https://github.com/victordedomenico/awesome-altstore): A curated awesome list of AltStore sources (JSON repositories)
 - [components/font-awesome](https://github.com/components/font-awesome): Shim repository for Font Awesome.
 - [dd5ht/awesome-hamradio](https://github.com/dd5ht/awesome-hamradio): Awesome hamradio repositories.
-- [victordedomenico/awesome-altstore](https://github.com/victordedomenico/awesome-altstore): A curated awesome list of AltStore sources (JSON repositories)
 - [transformeroptimus/awesome-superagi](https://github.com/transformeroptimus/awesome-superagi): Awesome Repository of SuperAGI
 - [shopify/awesome-hydrogen](https://github.com/shopify/awesome-hydrogen): A curated list of awesome Hydrogen things. (This repository is no longer maintained)
 - [reziamini/awesome-github](https://github.com/reziamini/awesome-github): List of awesome Github repository
