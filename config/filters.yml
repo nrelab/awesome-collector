@@ -4,12 +4,13 @@ filters:
     fork: false
     min_stars: 10
     min_forks: 0
-    languages:
-      - ""
+    languages: []
     license:
-      - "GPL-2.0-only"
-      - "GPL-3.0-only"
-      - "AGPL-3.0-only"
+      - "GPL-2.0"
+      - "GPL-3.0"
+      - "AGPL-3.0"
+    # Match these terms as case-insensitive substrings in repository metadata,
+    # not as whole words.
     keywords:
       - "click here"
       - "buy now"
@@ -18,22 +19,14 @@ filters:
       - "crypto airdrop"
       - "free ethereum"
   include_only:
+    # Empty allowlists impose no restriction; non-empty lists allow only listed values.
     languages: []
     licenses: []
     min_score: 0
   deduplication:
+    # URLs are normalized to the canonical github:owner/name ID before matching.
     match_fields:
-      - owner
-      - name
-      - url
-    canonical_url_formats:
-      - "https://github.com/{owner}/{name}"
-      - "https://github.com/{owner}/{name}/"
-      - "https://github.com/{owner}/{name}.git"
-      - "git@github.com:{owner}/{name}.git"
-      - "git://github.com/{owner}/{name}.git"
-      - "git@ssh.github.com:/{owner}/{name}"
-      - "github:{owner}/{name}"
+      - id
     normalization_rules:
       lowercase_owner: true
       lowercase_name: true
@@ -62,3 +55,49 @@ validation:
     - activity
     - score
     - health
+  properties:
+    id:
+      type: string
+    owner:
+      type: string
+    name:
+      type: string
+    url:
+      type: string
+      format: uri
+    collected_at:
+      type: string
+      format: date-time
+    description:
+      type: string
+    stars:
+      type: integer
+      minimum: 0
+    forks:
+      type: integer
+      minimum: 0
+    issues:
+      type: integer
+      minimum: 0
+    language:
+      type: string
+    topics:
+      type: array
+      items:
+        type: string
+    license:
+      type: string
+    archived:
+      type: boolean
+    awesome:
+      type: object
+    sources:
+      type: array
+      items:
+        type: object
+    activity:
+      type: object
+    score:
+      type: object
+    health:
+      type: object
