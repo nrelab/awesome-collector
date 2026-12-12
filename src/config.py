@@ -7,6 +7,7 @@ name: every value written to the ``categories`` table must appear in
 """
 
 import os
+import re
 from dataclasses import dataclass, field
 from typing import Any
 
@@ -22,6 +23,7 @@ class CategoryTaxonomy:
     parents: dict[str, list[str]] = field(default_factory=dict)
     keywords: dict[str, list[str]] = field(default_factory=dict)
     topics: dict[str, list[str]] = field(default_factory=dict)
+    exclusions: dict[str, list[str]] = field(default_factory=dict)
 
     @property
     def leaf_parent(self) -> dict[str, str]:
@@ -46,6 +48,9 @@ class CategoryTaxonomy:
 
     def topic_map(self) -> dict[str, list[str]]:
         return {leaf: list(values) for leaf, values in self.topics.items()}
+
+    def exclusion_map(self) -> dict[str, list[str]]:
+        return {leaf: list(values) for leaf, values in self.exclusions.items()}
 
     def filter_leaves(self, names: list[str]) -> list[str]:
         """Drop anything that is not a declared leaf, preserving order and uniqueness."""
@@ -109,8 +114,27 @@ def load_categories(config_dir: str = "config") -> CategoryTaxonomy:
 
     keywords = _load_index(data, "keywords", path, set(leaf_parent))
     topics = _load_index(data, "topics", path, set(leaf_parent))
+    exclusions = _load_index(data, "exclusions", path, set(leaf_parent))
 
-    return CategoryTaxonomy(parents=parents, keywords=keywords, topics=topics)
+    missing_keywords = sorted(set(leaf_parent) - set(keywords))
+    if missing_keywords:
+        raise ConfigError(
+            f"{path}: every taxonomy leaf must have keywords; missing: "
+            + ", ".join(missing_keywords)
+        )
+    missing_topics = sorted(set(leaf_parent) - set(topics))
+    if missing_topics:
+        raise ConfigError(
+            f"{path}: every taxonomy leaf must have topics; missing: "
+            + ", ".join(missing_topics)
+        )
+
+    return CategoryTaxonomy(
+        parents=parents,
+        keywords=keywords,
+        topics=topics,
+        exclusions=exclusions,
+    )
 
 
 def _load_index(
@@ -125,6 +149,15 @@ def _load_index(
             raise ConfigError(f"{path}: {key}.'{name}' is not a category in 'taxonomy'")
         entries = _string_list(values, f"{path}: {key}.{name}")
         if entries:
+            normalized: dict[str, str] = {}
+            for entry in entries:
+                normalized_entry = re.sub(r"[\s_-]+", "-", entry.lower()).strip("-")
+                if normalized_entry in normalized:
+                    raise ConfigError(
+                        f"{path}: {key}.'{name}' has duplicate or normalized "
+                        f"values '{normalized[normalized_entry]}' and '{entry}'"
+                    )
+                normalized[normalized_entry] = entry
             result[name] = entries
     return result
 

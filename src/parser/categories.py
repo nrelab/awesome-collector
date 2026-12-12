@@ -1,5 +1,4 @@
 import re
-from typing import Optional
 
 from src.config import CategoryTaxonomy
 from src.models import Repository
@@ -54,7 +53,7 @@ def extract_categories_from_markdown(markdown: str) -> list[dict]:
     return categories
 
 
-def _try_extract_repo_from_line(line: str) -> Optional[dict]:
+def _try_extract_repo_from_line(line: str) -> dict | None:
     github_urls = _GITHUB_URL_PATTERN.findall(line)
     if github_urls:
         link_match = re.match(
@@ -179,11 +178,20 @@ def _keyword_matcher(keyword: str) -> re.Pattern:
     return re.compile(escaped, re.IGNORECASE)
 
 
-def _matched_categories(text: str, index: dict[str, list[str]]) -> list[str]:
+def _matched_categories(
+    text: str,
+    index: dict[str, list[str]],
+    exclusions: dict[str, list[str]] | None = None,
+) -> list[str]:
     if not text.strip():
         return []
     matched = []
     for category, keywords in index.items():
+        if exclusions and any(
+            _keyword_matcher(excluded).search(text)
+            for excluded in exclusions.get(category, [])
+        ):
+            continue
         for keyword in keywords:
             if _keyword_matcher(keyword).search(text):
                 matched.append(category)
@@ -191,7 +199,7 @@ def _matched_categories(text: str, index: dict[str, list[str]]) -> list[str]:
     return matched
 
 
-def section_to_category(section: str, taxonomy: CategoryTaxonomy) -> Optional[str]:
+def section_to_category(section: str, taxonomy: CategoryTaxonomy) -> str | None:
     """Map an awesome-list heading onto a taxonomy leaf.
 
     Returns ``None`` when the heading cannot be resolved, so callers can drop
@@ -213,7 +221,7 @@ def section_to_category(section: str, taxonomy: CategoryTaxonomy) -> Optional[st
             if taxonomy.parent_of(leaf) == title
         }
 
-    matches = _matched_categories(title, index)
+    matches = _matched_categories(title, index, taxonomy.exclusion_map())
     return matches[0] if matches else None
 
 
@@ -243,7 +251,22 @@ def classify_repository(
     text = " ".join(
         [repo.description or "", " ".join(repo.topics or []), repo.name or ""]
     )
-    add(_matched_categories(text, taxonomy.keyword_map()))
+    keyword_matches = _matched_categories(
+        text,
+        taxonomy.keyword_map(),
+        taxonomy.exclusion_map(),
+    )
+
+    excluded = {
+        category
+        for category in ranked
+        if any(
+            _keyword_matcher(excluded_phrase).search(text)
+            for excluded_phrase in taxonomy.exclusion_map().get(category, [])
+        )
+    }
+    ranked[:] = [category for category in ranked if category not in excluded]
+    add(keyword_matches)
 
     return ranked[:max_categories]
 

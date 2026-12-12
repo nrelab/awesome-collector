@@ -605,3 +605,8 @@ topics:
     - ruby
     - rails
     - ruby-on-rails
+
+exclusions:
+  Search:
+    - search engine optimization
+    - seo

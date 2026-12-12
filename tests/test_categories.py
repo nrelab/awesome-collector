@@ -174,6 +174,14 @@ class TestClassifyRepository:
         categories = classify_repository(repo, taxonomy)
         assert "Monitoring" in categories or "Observability" in categories
 
+    def test_exclusions_suppress_false_positive(self, taxonomy):
+        repo = make_repo(
+            name="seo-tools",
+            description="Search engine optimization and SEO utilities",
+            topics=["search"],
+        )
+        assert "Search" not in classify_repository(repo, taxonomy)
+
     def test_classify_with_explicit_max(self, taxonomy):
         repo = make_repo(
             description="llm agents kubernetes terraform postgres prometheus",

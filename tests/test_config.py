@@ -81,6 +81,11 @@ class TestShippedConfig:
                 assert isinstance(values, list)
                 assert all(isinstance(v, str) for v in values)
 
+    def test_exclusion_maps_are_lists(self):
+        for values in self.taxonomy.exclusion_map().values():
+            assert isinstance(values, list)
+            assert all(isinstance(v, str) for v in values)
+
     def test_load_config_missing_file(self):
         with pytest.raises(ConfigError, match="not found"):
             load_config(CONFIG_DIR, "nonexistent")
@@ -147,6 +152,33 @@ class TestConfigErrors:
             "keywords": ["llm"],
         })
         with pytest.raises(ConfigError, match="keywords"):
+            load_categories(config_dir)
+
+    def test_missing_keyword_mapping_rejected(self, tmp_path):
+        config_dir = write_config(tmp_path, {
+            "taxonomy": {"AI": ["LLM"]},
+            "keywords": {},
+            "topics": {"LLM": ["llm"]},
+        })
+        with pytest.raises(ConfigError, match="every taxonomy leaf must have keywords"):
+            load_categories(config_dir)
+
+    def test_missing_topic_mapping_rejected(self, tmp_path):
+        config_dir = write_config(tmp_path, {
+            "taxonomy": {"AI": ["LLM"]},
+            "keywords": {"LLM": ["llm"]},
+            "topics": {},
+        })
+        with pytest.raises(ConfigError, match="every taxonomy leaf must have topics"):
+            load_categories(config_dir)
+
+    def test_normalized_duplicate_rejected(self, tmp_path):
+        config_dir = write_config(tmp_path, {
+            "taxonomy": {"AI": ["LLM"]},
+            "keywords": {"LLM": ["node js", "node-js"]},
+            "topics": {"LLM": ["llm"]},
+        })
+        with pytest.raises(ConfigError, match="duplicate or normalized"):
             load_categories(config_dir)
 
     def test_topics_key_not_in_taxonomy_rejected(self, tmp_path):
