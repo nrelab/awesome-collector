@@ -4,12 +4,12 @@ Machine-readable entry points for automated consumers of this dataset.
 
 ## Dataset
 
-- Total repositories: 4644
+- Total repositories: 4645
 - Categories: 55
 - Category groups: 9
-- Total stars: 25,015,841
+- Total stars: 25,018,336
 - Health ARCHIVED: 68
-- Health MAINTAINED: 1924
+- Health MAINTAINED: 1925
 - Health SLOW: 374
 - Health STALE: 1719
 - Health UNKNOWN: 559
@@ -25,10 +25,10 @@ Machine-readable entry points for automated consumers of this dataset.
   - `NLP` (26 repositories)
   - `RAG` (31 repositories)
   - `Robotics` (8 repositories)
-- `Data` (579 repositories)
+- `Data` (580 repositories)
   - `Analytics` (75 repositories)
   - `Data Engineering` (89 repositories)
-  - `Databases` (333 repositories)
+  - `Databases` (334 repositories)
   - `Search` (82 repositories)
 - `Development` (711 repositories)
   - `CLI` (345 repositories)
@@ -50,11 +50,11 @@ Machine-readable entry points for automated consumers of this dataset.
   - `Android` (61 repositories)
   - `Cross-Platform` (19 repositories)
   - `iOS` (48 repositories)
-- `Programming Languages` (4278 repositories)
+- `Programming Languages` (4279 repositories)
   - `C` (63 repositories)
   - `C#` (46 repositories)
   - `C++` (54 repositories)
-  - `Go` (2933 repositories)
+  - `Go` (2934 repositories)
   - `Java` (81 repositories)
   - `JavaScript` (292 repositories)
   - `Kotlin` (14 repositories)

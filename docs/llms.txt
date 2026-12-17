@@ -2,9 +2,9 @@
 
 > Curated index of awesome GitHub repositories for the NRE Lab knowledge base.
 
-Generated: 2026-12-16T19:51:53Z
+Generated: 2026-12-17T09:10:29Z
 
-Total repositories: 4644
+Total repositories: 4645
 
 ## AI
 
@@ -944,6 +944,7 @@ Total repositories: 4644
 - [rafaeljesus/tempdb](https://github.com/rafaeljesus/tempdb): Key-value store for temporary items :memo:
 - [alexeyco/pig](https://github.com/alexeyco/pig): Simple pgx wrapper to execute and scan query results
 - [pupizoid/ormlite](https://github.com/pupizoid/ormlite): Lightweight package containing some ORM-like features and helpers for sqlite databases.
+- [ichtrojan/olympian](https://github.com/ichtrojan/olympian): Fluent migration and seeder management in Go
 - [lucmq/go-shelve](https://github.com/lucmq/go-shelve): A persistent, map-like object for the Go programming language. Supports customization.
 - [ulovecode/gdcache](https://github.com/ulovecode/gdcache): gdcache is a pure non-intrusive cache library implemented by golang, you can use it to implement your own cache.
 - [profe-ajedrez/obreron](https://github.com/profe-ajedrez/obreron): Fast and cheap sql builder
@@ -4942,6 +4943,7 @@ Total repositories: 4644
 - [chmike/varint](https://github.com/chmike/varint): variable length integer encoding using prefix code
 - [chonthu/go-google-analytics](https://github.com/chonthu/go-google-analytics): Simple Reporting for Google Analytics
 - [matveynator/chicha-isotope-map](https://github.com/matveynator/chicha-isotope-map): See the unseen. This program visualizes radioactive traces, turning invisible pathways into vibrant maps.
+- [ichtrojan/olympian](https://github.com/ichtrojan/olympian): Fluent migration and seeder management in Go
 - [lucmq/go-shelve](https://github.com/lucmq/go-shelve): A persistent, map-like object for the Go programming language. Supports customization.
 - [koss-null/list](https://github.com/koss-null/list): go 1.23 implementation of linked list with iterators and generics support
 - [ulovecode/gdcache](https://github.com/ulovecode/gdcache): gdcache is a pure non-intrusive cache library implemented by golang, you can use it to implement your own cache.
@@ -7954,8 +7956,8 @@ Total repositories: 4644
 - [ichait/awesome-macos](https://github.com/ichait/awesome-macos):  A curated list of awesome applications, softwares, tools and shiny things for macOS.
 - [jordan-cutler/path-to-senior-engineer-handbook](https://github.com/jordan-cutler/path-to-senior-engineer-handbook): All the resources you need to get to Senior Engineer and beyond
 - [mhinz/vim-galore](https://github.com/mhinz/vim-galore): :mortar_board: All things Vim!
-- [gztchan/awesome-design](https://github.com/gztchan/awesome-design): 🌟 Curated design resources from all over the world.
 - [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos): A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.
+- [gztchan/awesome-design](https://github.com/gztchan/awesome-design): 🌟 Curated design resources from all over the world.
 - [carpedm20/awesome-hacking](https://github.com/carpedm20/awesome-hacking): A curated list of awesome Hacking tutorials, tools and resources
 - [public-api-lists/public-api-lists](https://github.com/public-api-lists/public-api-lists): A curated list of free public APIs — searchable, community-maintained, with a free JSON API.
 - [aniftyco/awesome-tailwindcss](https://github.com/aniftyco/awesome-tailwindcss): 😎 Awesome things related to Tailwind CSS
