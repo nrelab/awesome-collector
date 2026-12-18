@@ -2,9 +2,9 @@
 
 > Curated index of awesome GitHub repositories for the NRE Lab knowledge base.
 
-Generated: 2026-12-17T09:10:29Z
+Generated: 2026-12-18T09:02:29Z
 
-Total repositories: 4645
+Total repositories: 4646
 
 ## AI
 
@@ -111,8 +111,8 @@ Total repositories: 4645
 - [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates): 280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG   chatbots, email automation, social media, DevOps, and document processing. The largest open-source n8n template collection.
 - [dipakkr/awesome-ai-engineering](https://github.com/dipakkr/awesome-ai-engineering): 🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems.
 - [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills): A curated list of practical Codex skills for automating workflows across the Codex CLI and API.
-- [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills): A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills): Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.
+- [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills): A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code
 - [ikaijua/awesome-aitools](https://github.com/ikaijua/awesome-aitools): This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!
 - [walkinglabs/awesome-harness-engineering](https://github.com/walkinglabs/awesome-harness-engineering): 🛠️ Awesome tools & guides for harness engineering.
 - [xiaomingx/indie-hacker-tools-plus](https://github.com/xiaomingx/indie-hacker-tools-plus): 为独立开发者准备的精选技术栈和工具仓库来了！这里有你最需要的工具，帮你提升开发效率、节约成本，最重要的是——这些工具都是市场上热门的，经过验证的。🚀A curated collection of tech stacks and tools tailored for independent developers is here! these are proven, popular tools widely used in the industry. 🚀
@@ -993,6 +993,7 @@ Total repositories: 4645
 - [go-gormigrate/gormigrate](https://github.com/go-gormigrate/gormigrate): Minimalistic database migration helper for Gorm ORM
 - [benjaminjonard/koillection](https://github.com/benjaminjonard/koillection): Koillection is a self-hosted service allowing users to manage any kind of collections.
 - [ostafen/clover](https://github.com/ostafen/clover): A lightweight document-oriented NoSQL database written in pure Golang.
+- [riverqueue/river](https://github.com/riverqueue/river): The polyglot queue: Fast and reliable background jobs in Go, Java, JS, Ruby, and Rust on Postgres/SQLite.
 - [mathesar-foundation/mathesar](https://github.com/mathesar-foundation/mathesar): An intuitive spreadsheet-like interface that lets users of all technical skill levels view, edit, query, and collaborate on Postgres data directly. 100% open source and self hosted, with native Postgres access control.
 - [objectbox/objectbox-go](https://github.com/objectbox/objectbox-go): Embedded Go Database, the fast alternative to SQLite, gorm, etc.
 - [go-kivik/kivik](https://github.com/go-kivik/kivik): Common interface to CouchDB or CouchDB-like databases for Go and GopherJS
@@ -5710,6 +5711,7 @@ Total repositories: 4645
 - [pariz/gountries](https://github.com/pariz/gountries): Gountries provides: Countries (ISO-3166-1), Country Subdivisions(ISO-3166-2), Currencies (ISO 4217), Geo Coordinates(ISO-6709) as well as translations, country borders and other stuff exposed as struct data.
 - [jenkins-zh/jenkins-cli](https://github.com/jenkins-zh/jenkins-cli): Jenkins CLI allows you to manage your Jenkins in an easy way. Jenkins 命令行客户端
 - [osteele/liquid](https://github.com/osteele/liquid): A Liquid template engine in Go
+- [riverqueue/river](https://github.com/riverqueue/river): The polyglot queue: Fast and reliable background jobs in Go, Java, JS, Ruby, and Rust on Postgres/SQLite.
 - [objectbox/objectbox-go](https://github.com/objectbox/objectbox-go): Embedded Go Database, the fast alternative to SQLite, gorm, etc.
 - [guumaster/hostctl](https://github.com/guumaster/hostctl): Your dev tool to manage /etc/hosts like a pro!
 - [h2non/gentleman](https://github.com/h2non/gentleman): Plugin-driven, extensible HTTP client toolkit for Go
@@ -6408,6 +6410,7 @@ Total repositories: 4645
 - [baldissaramatheus/tasks.md](https://github.com/baldissaramatheus/tasks.md): A self-hosted, Markdown file based task management board
 - [uber/manifold](https://github.com/uber/manifold): A model-agnostic visual debugging tool for machine learning
 - [miroslavpejic85/mirotalksfu](https://github.com/miroslavpejic85/mirotalksfu): 🏆 Self-hosted, open-source WebRTC video conferencing platform for real-time communication and collaboration. A modern alternative to Zoom, Google Meet, Jitsi Meet, and Microsoft Teams, powered by scalable SFU architecture with Mediasoup.
+- [riverqueue/river](https://github.com/riverqueue/river): The polyglot queue: Fast and reliable background jobs in Go, Java, JS, Ruby, and Rust on Postgres/SQLite.
 - [mathesar-foundation/mathesar](https://github.com/mathesar-foundation/mathesar): An intuitive spreadsheet-like interface that lets users of all technical skill levels view, edit, query, and collaborate on Postgres data directly. 100% open source and self hosted, with native Postgres access control.
 - [offen/offen](https://github.com/offen/offen): Offen Fair Web Analytics
 - [genea-app/genea-app](https://github.com/genea-app/genea-app): Visually build and edit family trees online. Genea is a completely serverless solution for consuming and authoring GEDCOM genealogy data.
@@ -6467,8 +6470,8 @@ Total repositories: 4645
 - [viatsko/awesome-vscode](https://github.com/viatsko/awesome-vscode): 🎨 A curated list of delightful VS Code packages and resources.
 - [lissy93/dashy](https://github.com/lissy93/dashy): 🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!
 - [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin): A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表
-- [hemanth/functional-programming-jargon](https://github.com/hemanth/functional-programming-jargon): Jargon from the functional programming world in simple terms!
 - [laoma528/awesome-zhuiju-free](https://github.com/laoma528/awesome-zhuiju-free): 免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。
+- [hemanth/functional-programming-jargon](https://github.com/hemanth/functional-programming-jargon): Jargon from the functional programming world in simple terms!
 - [dexteryy/spellbook-of-modern-webdev](https://github.com/dexteryy/spellbook-of-modern-webdev): A Big Picture, Thesaurus, and Taxonomy of Modern JavaScript Web Development
 - [thedaviddias/front-end-performance-checklist](https://github.com/thedaviddias/front-end-performance-checklist): 🎮 The only Front-End Performance Checklist that runs faster than the others
 - [vitejs/awesome-vite](https://github.com/vitejs/awesome-vite): ⚡️ A curated list of awesome things related to Vite.js
@@ -6865,8 +6868,8 @@ Total repositories: 4645
 - [coderonion/awesome-cuda-and-hpc](https://github.com/coderonion/awesome-cuda-and-hpc): 🚀🚀🚀 This repository lists some awesome public CUDA, cuda-python, cuBLAS, cuDNN, CUTLASS, TensorRT, TensorRT-LLM, Triton, TVM, MLIR, PTX and High Performance Computing (HPC) projects.
 - [king04aman/all-in-one-python-projects](https://github.com/king04aman/all-in-one-python-projects): A huge collection of awesome beginner-friendly Python projects starting from very basics to advance. Prefect repository for learning python and enhancing your python programming skills.
 - [prathimacode-hub/awesome_python_scripts](https://github.com/prathimacode-hub/awesome_python_scripts): 🚀 Curated collection of Awesome Python Scripts which will make you go wow. Dive into this world of 360+ scripts. Feel free to contribute. Show your support by ✨this repository.
-- [geiserx/awesome-spain](https://github.com/geiserx/awesome-spain): Una selección de software open source que da soporte específico a España
 - [kael-odin/awesome-academic-research-skills](https://github.com/kael-odin/awesome-academic-research-skills): 面向中文用户的学术论文与科研 Agent Skill 每日排行榜 · 自动搜索、过滤并排名 GitHub 上的 Claude Code / Codex / OpenCode 科研 Skill 仓库
+- [geiserx/awesome-spain](https://github.com/geiserx/awesome-spain): Una selección de software open source que da soporte específico a España
 - [wh000wh000/awesome-jev-live](https://github.com/wh000wh000/awesome-jev-live): Awesome Jev — evidence-graded index of TypeSafe System One: SDKs, MCP tools, agents, apps and open models. 20 languages, rebuilt every 2 hours.
 - [javedali99/python-resources-for-earth-sciences](https://github.com/javedali99/python-resources-for-earth-sciences): A Curated List of Python Resources for Earth Sciences
 - [zhilizju/awesome-instruction-tuning](https://github.com/zhilizju/awesome-instruction-tuning): A curated list of awesome instruction tuning datasets, models, papers and repositories.
@@ -6935,6 +6938,7 @@ Total repositories: 4645
 - [onetimesecret/onetimesecret](https://github.com/onetimesecret/onetimesecret): Read-only mirror of https://gitlab.com/onetimesecret/onetimesecret. Keep passwords and other sensitive information out of your chat logs and inboxes.
 - [osteele/tuesday](https://github.com/osteele/tuesday): Ruby-compatible strftime for golang
 - [openstreetmap/openstreetmap-website](https://github.com/openstreetmap/openstreetmap-website): The Rails application that powers OpenStreetMap
+- [riverqueue/river](https://github.com/riverqueue/river): The polyglot queue: Fast and reliable background jobs in Go, Java, JS, Ruby, and Rust on Postgres/SQLite.
 - [octobox/octobox](https://github.com/octobox/octobox): 📮 Untangle your GitHub Notifications
 - [weechat/weechat](https://github.com/weechat/weechat): The extensible chat client.
 - [openfoodfoundation/openfoodnetwork](https://github.com/openfoodfoundation/openfoodnetwork): Connect suppliers, distributors and consumers to trade local produce.
@@ -7039,6 +7043,7 @@ Total repositories: 4645
 - [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo): Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.
 - [izderadicka/audioserve](https://github.com/izderadicka/audioserve): Simple personal server to serve audiofiles files from folders.  Intended primarily for audio books, but anything with decent folder structure will do.
 - [orhun/rustypaste](https://github.com/orhun/rustypaste): A minimal file upload/pastebin service.
+- [riverqueue/river](https://github.com/riverqueue/river): The polyglot queue: Fast and reliable background jobs in Go, Java, JS, Ruby, and Rust on Postgres/SQLite.
 - [start9labs/start-technologies](https://github.com/start9labs/start-technologies): Monorepo for StartOS, StartWRT, StartTunnel, start-sdk, start-docs, start-cli, start-registry, patch-db, and various shared libraries
 - [rustrak/rustrak](https://github.com/rustrak/rustrak): Self-hosted, open-source Sentry alternative in Rust. Error tracking, performance, logs and AI agent traces in one small container that works with the Sentry SDKs. SQLite or PostgreSQL.
 - [ferronweb/ferron](https://github.com/ferronweb/ferron): A fast, modern web server built for production debugging.

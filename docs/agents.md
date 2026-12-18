@@ -4,12 +4,12 @@ Machine-readable entry points for automated consumers of this dataset.
 
 ## Dataset
 
-- Total repositories: 4645
+- Total repositories: 4646
 - Categories: 55
 - Category groups: 9
-- Total stars: 25,018,336
+- Total stars: 25,029,198
 - Health ARCHIVED: 68
-- Health MAINTAINED: 1925
+- Health MAINTAINED: 1926
 - Health SLOW: 374
 - Health STALE: 1719
 - Health UNKNOWN: 559
@@ -25,10 +25,10 @@ Machine-readable entry points for automated consumers of this dataset.
   - `NLP` (26 repositories)
   - `RAG` (31 repositories)
   - `Robotics` (8 repositories)
-- `Data` (580 repositories)
+- `Data` (581 repositories)
   - `Analytics` (75 repositories)
   - `Data Engineering` (89 repositories)
-  - `Databases` (334 repositories)
+  - `Databases` (335 repositories)
   - `Search` (82 repositories)
 - `Development` (711 repositories)
   - `CLI` (345 repositories)
@@ -50,17 +50,17 @@ Machine-readable entry points for automated consumers of this dataset.
   - `Android` (61 repositories)
   - `Cross-Platform` (19 repositories)
   - `iOS` (48 repositories)
-- `Programming Languages` (4279 repositories)
+- `Programming Languages` (4283 repositories)
   - `C` (63 repositories)
   - `C#` (46 repositories)
   - `C++` (54 repositories)
-  - `Go` (2934 repositories)
+  - `Go` (2935 repositories)
   - `Java` (81 repositories)
-  - `JavaScript` (292 repositories)
+  - `JavaScript` (293 repositories)
   - `Kotlin` (14 repositories)
   - `Python` (367 repositories)
-  - `Ruby` (56 repositories)
-  - `Rust` (101 repositories)
+  - `Ruby` (57 repositories)
+  - `Rust` (102 repositories)
   - `Swift` (13 repositories)
   - `TypeScript` (258 repositories)
 - `Security` (395 repositories)
