@@ -4,69 +4,69 @@ Machine-readable entry points for automated consumers of this dataset.
 
 ## Dataset
 
-- Total repositories: 4646
+- Total repositories: 4654
 - Categories: 55
 - Category groups: 9
-- Total stars: 25,029,198
+- Total stars: 25,035,459
 - Health ARCHIVED: 68
-- Health MAINTAINED: 1926
+- Health MAINTAINED: 1932
 - Health SLOW: 374
 - Health STALE: 1719
-- Health UNKNOWN: 559
+- Health UNKNOWN: 561
 
 ## Categories
 
-- `AI` (513 repositories)
-  - `Agents` (125 repositories)
+- `AI` (515 repositories)
+  - `Agents` (126 repositories)
   - `Audio` (61 repositories)
   - `Computer Vision` (22 repositories)
   - `LLM` (129 repositories)
-  - `Machine Learning` (111 repositories)
+  - `Machine Learning` (112 repositories)
   - `NLP` (26 repositories)
   - `RAG` (31 repositories)
   - `Robotics` (8 repositories)
-- `Data` (581 repositories)
-  - `Analytics` (75 repositories)
+- `Data` (586 repositories)
+  - `Analytics` (76 repositories)
   - `Data Engineering` (89 repositories)
-  - `Databases` (335 repositories)
-  - `Search` (82 repositories)
-- `Development` (711 repositories)
-  - `CLI` (345 repositories)
+  - `Databases` (338 repositories)
+  - `Search` (83 repositories)
+- `Development` (712 repositories)
+  - `CLI` (346 repositories)
   - `Game Development` (42 repositories)
   - `Mobile Development` (69 repositories)
   - `Web Development` (255 repositories)
-- `Infrastructure` (987 repositories)
+- `Infrastructure` (991 repositories)
   - `CI/CD` (47 repositories)
   - `Cloud` (145 repositories)
-  - `DevOps` (91 repositories)
-  - `Docker` (253 repositories)
-  - `Kubernetes` (83 repositories)
+  - `DevOps` (92 repositories)
+  - `Docker` (254 repositories)
+  - `Kubernetes` (84 repositories)
   - `Linux` (125 repositories)
   - `Logging` (71 repositories)
-  - `Monitoring` (82 repositories)
+  - `Monitoring` (83 repositories)
   - `Observability` (77 repositories)
   - `Terraform` (13 repositories)
 - `Mobile` (128 repositories)
   - `Android` (61 repositories)
   - `Cross-Platform` (19 repositories)
   - `iOS` (48 repositories)
-- `Programming Languages` (4283 repositories)
+- `Programming Languages` (4290 repositories)
   - `C` (63 repositories)
   - `C#` (46 repositories)
   - `C++` (54 repositories)
-  - `Go` (2935 repositories)
+  - `Go` (2939 repositories)
   - `Java` (81 repositories)
-  - `JavaScript` (293 repositories)
+  - `JavaScript` (294 repositories)
   - `Kotlin` (14 repositories)
   - `Python` (367 repositories)
   - `Ruby` (57 repositories)
   - `Rust` (102 repositories)
   - `Swift` (13 repositories)
-  - `TypeScript` (258 repositories)
-- `Security` (395 repositories)
+  - `TypeScript` (260 repositories)
+- `Security` (396 repositories)
   - `AppSec` (178 repositories)
   - `Cloud Security` (4 repositories)
-  - `Cryptography` (83 repositories)
+  - `Cryptography` (84 repositories)
   - `DFIR` (10 repositories)
   - `Detection Engineering` (2 repositories)
   - `Malware` (24 repositories)

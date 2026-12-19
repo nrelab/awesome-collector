@@ -2,9 +2,9 @@
 
 > Curated index of awesome GitHub repositories for the NRE Lab knowledge base.
 
-Generated: 2026-12-18T09:02:29Z
+Generated: 2026-12-19T08:43:59Z
 
-Total repositories: 4646
+Total repositories: 4654
 
 ## AI
 
@@ -126,6 +126,7 @@ Total repositories: 4646
 - [wecoai/awesome-autoresearch](https://github.com/wecoai/awesome-autoresearch): Curated list of AutoResearch use cases with optimization traces and open source implementations
 - [evolink-ai/awesome-openclaw-usecases-moltbook](https://github.com/evolink-ai/awesome-openclaw-usecases-moltbook): 📚 Real-world OpenClaw automation examples from Moltbook
 - [cporter202/agentic-ai-apis](https://github.com/cporter202/agentic-ai-apis): The ultimate collection of APIs for building autonomous AI agents — 2,036 production-ready APIs across Agents, AI Models, and MCP Servers. Stop wasting weeks building infrastructure. Plug these in and ship your agent today.
+- [toolsdk-ai/toolsdk-mcp-registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry): MCPSDK.dev(ToolSDK.ai)'s Awesome MCP Servers and Packages Registry and Database with Structured JSON configurations. Supports OAuth2.1, DCR...
 - [abdelstark/awesome-typesafe-jev](https://github.com/abdelstark/awesome-typesafe-jev): Awesome Jev: a source-backed field guide to TypeSafe's System One model, with SDKs, live demos, agent tools, and independent evaluations.
 - [bruc3van/awesome-dsh-plugin-pro](https://github.com/bruc3van/awesome-dsh-plugin-pro): DSH（DeepSeek Harness）插件审核目录与订阅源：30,000+ 核实仓库、300 编辑精选，驱动 DSH Market Pro 市场与发现页。Reviewed DSH plugin market directory & Discover feed — topic-spam filtered, daily updated.
 - [zhiyuan-fan/awesome-deepseek-harness-plugins](https://github.com/zhiyuan-fan/awesome-deepseek-harness-plugins): Curated DeepSeek Harness (DSH) plugins, extensions, tools, skills, clients, runtimes, integrations, and verified references — English and Chinese.
@@ -470,6 +471,7 @@ Total repositories: 4646
 - [correia-jpv/fucking-awesome-machine-learning](https://github.com/correia-jpv/fucking-awesome-machine-learning): A curated list of awesome Machine Learning frameworks, libraries and software. With repository stars⭐ and forks🍴
 - [correia-jpv/fucking-awesome-deep-learning](https://github.com/correia-jpv/fucking-awesome-deep-learning): A curated list of awesome Deep Learning tutorials, projects and communities. With repository stars⭐ and forks🍴
 - [asampat3090/production-level-machine-learning](https://github.com/asampat3090/production-level-machine-learning): curated list of awesome open source repositories for data pipelining and machine learning in production.
+- [statmlben/awesome-statml](https://github.com/statmlben/awesome-statml): This repository contains a list of awesome literature in statistics and machine learning.
 
 ### NLP
 
@@ -595,6 +597,7 @@ Total repositories: 4646
 - [swetrix/selfhosting](https://github.com/swetrix/selfhosting): Docker Compose setup to self-host Swetrix CE - a privacy-focused, cookieless web analytics platform
 - [scigolib/hdf5](https://github.com/scigolib/hdf5): Modern Pure Go implementation of the HDF5 file format
 - [ogfris/gostats](https://github.com/ogfris/gostats): GoStats is a go library for math statistics mostly used in ML domains, it covers most of the statistical measures functions.
+- [rskgroup/haystak-tds-spi](https://github.com/rskgroup/haystak-tds-spi): Non-GPL TDS SQL-wire gateway shipped as importable Go modules
 - [janpfeifer/gonb](https://github.com/janpfeifer/gonb): GoNB, a Go Notebook Kernel for Jupyter
 - [vladkens/ghstats](https://github.com/vladkens/ghstats): Your own GitHub analytics. GitHub forgets your traffic after 14 days, ghstats keeps it forever. Track stars, views and clones, and show them off with cards and badges.
 - [hitkeep/hitkeep](https://github.com/hitkeep/hitkeep): 100% open-source, AI-native web analytics with cookieless tracking, open exports, custom domains, and SSO—self-hosted as one Go binary or managed in EU/US cloud.
@@ -796,6 +799,7 @@ Total repositories: 4646
 - [limbas/limbas](https://github.com/limbas/limbas): Low-code database framework that fits your needs
 - [georgysavva/scany](https://github.com/georgysavva/scany): Library for scanning data from a database into Go structs and more
 - [meme-search/meme-search](https://github.com/meme-search/meme-search): The open source Meme Search Engine and Finder.  Free and built to self-host locally with Python, Ruby, and Docker.
+- [karthikeyankc/discuss](https://github.com/karthikeyankc/discuss): Discuss is an ultra-lightweight, fast, open-source comment system. A customisable 10 KB widget, threaded replies, an admin dashboard with moderation and spam controls, multi-site support, and plugins. Works on Hugo, Jekyll, Eleventy, Astro, WordPress, or any site. A self-hosted, private alternative to Disqus, giscus, Isso, and Remark42.
 - [sklinkert/go-ddd](https://github.com/sklinkert/go-ddd): Opinionated Domain Driven Design Template for Go
 - [pikoci/pikoci](https://github.com/pikoci/pikoci): The CI/CD that grows with you. One binary, any database, runs anywhere.
 - [mybb/mybb](https://github.com/mybb/mybb): MyBB is a free and open source forum software.
@@ -889,6 +893,7 @@ Total repositories: 4646
 - [davidbelicza/semantic-search](https://github.com/davidbelicza/semantic-search): 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.
 - [nicobistolfi/go-postgres-s3-backup](https://github.com/nicobistolfi/go-postgres-s3-backup): A serverless backup solution for PostgreSQL databases using AWS Lambda, with automatic daily, monthly, and yearly backup rotation to S3.
 - [arikama/go-mysql-test-container](https://github.com/arikama/go-mysql-test-container): Golang MySQL testcontainer package
+- [rskgroup/haystak-tds-spi](https://github.com/rskgroup/haystak-tds-spi): Non-GPL TDS SQL-wire gateway shipped as importable Go modules
 - [dolibarr/dolibarr](https://github.com/dolibarr/dolibarr): Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.
 - [nalgeon/redka](https://github.com/nalgeon/redka): Redis re-implemented with SQL
 - [breeze0806/go-etl](https://github.com/breeze0806/go-etl): go-etl is a toolset for data extraction, transformation and loading.
@@ -1051,6 +1056,7 @@ Total repositories: 4646
 - [ontola/atomic-server](https://github.com/ontola/atomic-server): An open source headless CMS / real-time database. Powerful table editor, full-text search, and SDKs for JS / React / Svelte.
 - [dataexpert-io/data-engineer-handbook](https://github.com/dataexpert-io/data-engineer-handbook): This is a repo with links to everything you'd ever want to learn about data engineering
 - [pavelgrigoryevds/awesome-data-analysis](https://github.com/pavelgrigoryevds/awesome-data-analysis): 🚀 500+ curated resources for Data Analysis & Data Science: Python, SQL, Statistics, ML, AI, Visualization, Cheatsheets, Roadmaps, Interview Prep. For beginners and experts.
+- [toolsdk-ai/toolsdk-mcp-registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry): MCPSDK.dev(ToolSDK.ai)'s Awesome MCP Servers and Packages Registry and Database with Structured JSON configurations. Supports OAuth2.1, DCR...
 - [dgomesbr/awesome-aws-workshops](https://github.com/dgomesbr/awesome-aws-workshops): (Unofficial) curated list of awesome workshops found around in the internet. As we all have been there, finding that workshop that you have just attended shouldn't be hard. The idea is to provide an easy central repository, in a collaborative way.
 - [yigtwxx/awesome-rag-production](https://github.com/yigtwxx/awesome-rag-production): A curated list of battle-tested tools, frameworks, and best practices for building scalable, production-grade Retrieval-Augmented Generation (RAG) systems.
 - [correia-jpv/fucking-awesome-bigdata](https://github.com/correia-jpv/fucking-awesome-bigdata): A curated list of awesome big data frameworks, resources and other awesomeness. With repository stars⭐ and forks🍴
@@ -1123,6 +1129,7 @@ Total repositories: 4646
 - [xcodersun/eywa](https://github.com/xcodersun/eywa): Make IoT a lot more fun with data.
 - [manticoresoftware/manticoresearch](https://github.com/manticoresoftware/manticoresearch): Open-source search database for full-text, vector, and hybrid search with real-time indexing and SQL.
 - [erpc/erpc](https://github.com/erpc/erpc): eRPC — fault-tolerant evm rpc proxy
+- [xuemian168/domain-scanner](https://github.com/xuemian168/domain-scanner): Find available domain names in bulk — Go CLI + web UI. Registry-accurate via RDAP, with DNS/WHOIS fallback and regex/dictionary filters. 域名批量可注册性扫描工具
 - [bitmagnet-io/bitmagnet](https://github.com/bitmagnet-io/bitmagnet): A self-hosted BitTorrent indexer, DHT crawler, content classifier and torrent search engine with web UI, GraphQL API and Servarr stack integration.
 - [kelindar/column](https://github.com/kelindar/column): High-performance, columnar, in-memory store with bitmap indexing in Go
 - [m8sec/crosslinked](https://github.com/m8sec/crosslinked): LinkedIn enumeration tool to extract valid employee names from an organization through search engine scraping
@@ -1420,6 +1427,7 @@ Total repositories: 4646
 - [davrodpin/mole](https://github.com/davrodpin/mole): CLI application to create ssh tunnels focused on resiliency and user experience.
 - [yassinebenaid/bunster](https://github.com/yassinebenaid/bunster): Compile shell scripts to static binaries.
 - [gosuri/uilive](https://github.com/gosuri/uilive): uilive is a go library for updating terminal output in realtime
+- [xuemian168/domain-scanner](https://github.com/xuemian168/domain-scanner): Find available domain names in bulk — Go CLI + web UI. Registry-accurate via RDAP, with DNS/WHOIS fallback and regex/dictionary filters. 域名批量可注册性扫描工具
 - [asciimoo/wuzz](https://github.com/asciimoo/wuzz): Interactive cli tool for HTTP inspection
 - [posener/complete](https://github.com/posener/complete): bash completion written in go + bash completion for go command
 - [jenkins-zh/jenkins-cli](https://github.com/jenkins-zh/jenkins-cli): Jenkins CLI allows you to manage your Jenkins in an easy way. Jenkins 命令行客户端
@@ -2140,6 +2148,7 @@ Total repositories: 4646
 - [lynxbase/lynxdb](https://github.com/lynxbase/lynxdb): A lightweight schema-on-read analytics in a single binary
 - [mulgadc/spinifex](https://github.com/mulgadc/spinifex): Open-source, AWS-compatible cloud for bare-metal, edge and on-premise. Run existing AWS CLI, SDK and Terraform workflows against EC2, EBS, S3, VPC, IAM, EKS and RDS on your own servers.
 - [runwisp/runwisp](https://github.com/runwisp/runwisp): Cron job manager + process supervisor in a single binary. Web dashboard, TUI, retries, failure notifications. crond/supervisord replacement
+- [bytestrix/infracanvas](https://github.com/bytestrix/infracanvas): Live Docker & Kubernetes infrastructure visualization - containers, pods, volumes, and networks in one visual map. No VPN, no inbound ports.
 - [flipt-io/flipt](https://github.com/flipt-io/flipt): Enterprise-ready, Git native feature management solution
 - [updatecli/updatecli](https://github.com/updatecli/updatecli): A Declarative Update Policy Engine
 - [homeserverhq/hshq](https://github.com/homeserverhq/hshq): HomeServer Infrastructure and Integrated Installer
@@ -2381,6 +2390,7 @@ Total repositories: 4646
 - [fuzzygrim/yamtrack](https://github.com/fuzzygrim/yamtrack): A self hosted media tracker.
 - [wardpearce/paaster](https://github.com/wardpearce/paaster): Paaster is a secure and user-friendly pastebin application that prioritizes privacy and simplicity. With end-to-end encryption and paste history, Paaster ensures that your pasted code remains confidential and accessible.
 - [will-be-done/will-be-done](https://github.com/will-be-done/will-be-done): Local-first task manager with a visual weekly timeline. Works offline, syncs across devices, and self-hosts with one Docker command. Uses SQLite by default, so no external database is needed.
+- [bytestrix/infracanvas](https://github.com/bytestrix/infracanvas): Live Docker & Kubernetes infrastructure visualization - containers, pods, volumes, and networks in one visual map. No VPN, no inbound ports.
 - [mother-of-all-self-hosting/mash-playbook](https://github.com/mother-of-all-self-hosting/mash-playbook): 🐋 Ansible playbook which helps you host various FOSS services as Docker containers on your own server
 - [zoriya/kyoo](https://github.com/zoriya/kyoo): A portable and vast media library solution.
 - [rustrak/rustrak](https://github.com/rustrak/rustrak): Self-hosted, open-source Sentry alternative in Rust. Error tracking, performance, logs and AI agent traces in one small container that works with the Sentry SDKs. SQLite or PostgreSQL.
@@ -2492,6 +2502,7 @@ Total repositories: 4646
 - [kazhuravlev/healthcheck](https://github.com/kazhuravlev/healthcheck): Readiness probes for Kubernetes application
 - [lalamove/konfig](https://github.com/lalamove/konfig): Composable, observable and performant config handling for Go for the distributed processing era
 - [cloudquery/cloudquery](https://github.com/cloudquery/cloudquery): Data pipelines for cloud config and security data. Build cloud asset inventory, CSPM, FinOps, and vulnerability management solutions. Extract from AWS, Azure, GCP, and 70+ cloud and SaaS sources.
+- [bytestrix/infracanvas](https://github.com/bytestrix/infracanvas): Live Docker & Kubernetes infrastructure visualization - containers, pods, volumes, and networks in one visual map. No VPN, no inbound ports.
 - [apecloud/kubeblocks](https://github.com/apecloud/kubeblocks): KubeBlocks is a Kubernetes Operator designed to manage a variety of databases and streaming systems, including MySQL, PostgreSQL, MongoDB, Redis, RabbitMQ, RocketMQ, and more, within Kubernetes environments.
 - [k0sproject/k0s](https://github.com/k0sproject/k0s): k0s - The Zero Friction Kubernetes
 - [fairwindsops/goldilocks](https://github.com/fairwindsops/goldilocks): Get your resource requests "Just Right"
@@ -2772,6 +2783,7 @@ Total repositories: 4646
 - [danielbrendel/hortusfox-web](https://github.com/danielbrendel/hortusfox-web): Self-hosted collaborative plant management and tracking system for plant enthusiasts
 - [sipcapture/homer](https://github.com/sipcapture/homer): HOMER - 100% Open-Source SIP, VoIP, RTC Packet Capture & Monitoring
 - [runwisp/runwisp](https://github.com/runwisp/runwisp): Cron job manager + process supervisor in a single binary. Web dashboard, TUI, retries, failure notifications. crond/supervisord replacement
+- [bytestrix/infracanvas](https://github.com/bytestrix/infracanvas): Live Docker & Kubernetes infrastructure visualization - containers, pods, volumes, and networks in one visual map. No VPN, no inbound ports.
 - [prismelabs/analytics](https://github.com/prismelabs/analytics): ◢ High-perfomance, self-hosted and privacy-focused web analytics service. Written in Go.
 - [mother-of-all-self-hosting/mash-playbook](https://github.com/mother-of-all-self-hosting/mash-playbook): 🐋 Ansible playbook which helps you host various FOSS services as Docker containers on your own server
 - [rustrak/rustrak](https://github.com/rustrak/rustrak): Self-hosted, open-source Sentry alternative in Rust. Error tracking, performance, logs and AI agent traces in one small container that works with the Sentry SDKs. SQLite or PostgreSQL.
@@ -4403,6 +4415,7 @@ Total repositories: 4646
 - [vinod-morya/fibersse](https://github.com/vinod-morya/fibersse): Production-grade Server-Sent Events (SSE) for Fiber v3. Event coalescing, priority lanes, topic wildcards, adaptive throttling, built-in auth, Prometheus metrics, graceful drain.
 - [arikama/go-mysql-test-container](https://github.com/arikama/go-mysql-test-container): Golang MySQL testcontainer package
 - [evoleinik/claude-grep](https://github.com/evoleinik/claude-grep): grep for your Claude Code conversations — regex + semantic search, agent-friendly output
+- [rskgroup/haystak-tds-spi](https://github.com/rskgroup/haystak-tds-spi): Non-GPL TDS SQL-wire gateway shipped as importable Go modules
 - [fleetdm/fleet](https://github.com/fleetdm/fleet): Open device management
 - [imroc/req](https://github.com/imroc/req): Simple Go HTTP client with Black Magic
 - [beelzebub-labs/beelzebub](https://github.com/beelzebub-labs/beelzebub): A secure low code deception runtime framework, leveraging AI for system virtualization.
@@ -4632,6 +4645,7 @@ Total repositories: 4646
 - [ivpusic/grpool](https://github.com/ivpusic/grpool): Lightweight Goroutine pool
 - [meloalright/guora](https://github.com/meloalright/guora): 🖖🏻 A self-hosted Quora like web application written in Go  基于 Golang 类似知乎的私有部署问答应用 包含问答、评论、点赞、管理后台等功能
 - [marmotdata/marmot](https://github.com/marmotdata/marmot): The open source knowledgehouse for your company. Marmot knows what your data means, governs who may use it and runs every query your people and agents make, checked and recorded. Catalog, lineage, governed SQL and an MCP server in one Go binary.
+- [emmansun/gmsm](https://github.com/emmansun/gmsm): ShangMi (SM) cipher suites for Go (Go语言商用密码软件)
 - [leonelquinteros/gotext](https://github.com/leonelquinteros/gotext): Go (Golang) GNU gettext utilities package
 - [heymaikol/network-doctor](https://github.com/heymaikol/network-doctor): Network Doctor is a cross-platform network troubleshooting TUI that turns interface, DNS, TCP, TLS, HTTP, proxy, and path-MTU checks into one plain-English diagnosis.
 - [snwfdhmp/errlog](https://github.com/snwfdhmp/errlog): Reduce debugging time. Use static & stack-trace analysis to identify the error immediately.
@@ -5689,6 +5703,7 @@ Total repositories: 4646
 - [luzifer/ots](https://github.com/luzifer/ots): One-Time-Secret sharing platform with a symmetric 256bit AES encryption in the browser
 - [paesslerag/gval](https://github.com/paesslerag/gval): Expression evaluation in golang
 - [valyala/gorpc](https://github.com/valyala/gorpc): Simple, fast and scalable golang rpc library for high load
+- [xuemian168/domain-scanner](https://github.com/xuemian168/domain-scanner): Find available domain names in bulk — Go CLI + web UI. Registry-accurate via RDAP, with DNS/WHOIS fallback and regex/dictionary filters. 域名批量可注册性扫描工具
 - [onrik/ethrpc](https://github.com/onrik/ethrpc): Golang client for ethereum json rpc api
 - [asciimoo/wuzz](https://github.com/asciimoo/wuzz): Interactive cli tool for HTTP inspection
 - [bitmagnet-io/bitmagnet](https://github.com/bitmagnet-io/bitmagnet): A self-hosted BitTorrent indexer, DHT crawler, content classifier and torrent search engine with web UI, GraphQL API and Servarr stack integration.
@@ -5826,6 +5841,7 @@ Total repositories: 4646
 - [lin-snow/ech0](https://github.com/lin-snow/ech0): Ech0 – An open-source, self-hosted lightweight publishing platform for personal idea sharing.
 - [xitonix/trubka](https://github.com/xitonix/trubka): A CLI tool for Kafka
 - [runwisp/runwisp](https://github.com/runwisp/runwisp): Cron job manager + process supervisor in a single binary. Web dashboard, TUI, retries, failure notifications. crond/supervisord replacement
+- [bytestrix/infracanvas](https://github.com/bytestrix/infracanvas): Live Docker & Kubernetes infrastructure visualization - containers, pods, volumes, and networks in one visual map. No VPN, no inbound ports.
 - [blind-oracle/psql-streamer](https://github.com/blind-oracle/psql-streamer): Stream database events from PostgreSQL to Kafka
 - [emitter-io/emitter](https://github.com/emitter-io/emitter): High performance, distributed and low latency publish-subscribe platform.
 - [s-rah/onionscan](https://github.com/s-rah/onionscan): OnionScan is a free and open source tool for investigating the Dark Web.
@@ -6294,6 +6310,7 @@ Total repositories: 4646
 - [psi-4ward/psitransfer](https://github.com/psi-4ward/psitransfer): Simple open source self-hosted file sharing solution.
 - [mozzo1000/booklogr](https://github.com/mozzo1000/booklogr): A simple, self-hosted service to keep track of your personal library 📚
 - [hasangergames/suroi](https://github.com/hasangergames/suroi): An open-source 2D battle royale game inspired by surviv.io. Work in progress.
+- [karthikeyankc/discuss](https://github.com/karthikeyankc/discuss): Discuss is an ultra-lightweight, fast, open-source comment system. A customisable 10 KB widget, threaded replies, an admin dashboard with moderation and spam controls, multi-site support, and plugins. Works on Hugo, Jekyll, Eleventy, Astro, WordPress, or any site. A self-hosted, private alternative to Disqus, giscus, Isso, and Remark42.
 - [gofiber/fiber](https://github.com/gofiber/fiber): ⚡️ Express inspired web framework written in Go
 - [lutzroeder/netron](https://github.com/lutzroeder/netron): Visualizer for neural network, deep learning and machine learning models
 - [hargata/lubelog](https://github.com/hargata/lubelog): LubeLogger is a web-based vehicle maintenance and fuel mileage tracker
@@ -6463,8 +6480,8 @@ Total repositories: 4646
 - [thedaviddias/front-end-checklist](https://github.com/thedaviddias/front-end-checklist): 🗂 The essential checklist for modern web development, for humans and AI agents
 - [sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs): :zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY]
 - [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps): 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps
-- [goabstract/awesome-design-tools](https://github.com/goabstract/awesome-design-tools): The best design tools and plugins for everything 👉
 - [github/awesome-copilot](https://github.com/github/awesome-copilot): Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
+- [goabstract/awesome-design-tools](https://github.com/goabstract/awesome-design-tools): The best design tools and plugins for everything 👉
 - [patrickjs/awesome-cursorrules](https://github.com/patrickjs/awesome-cursorrules): 📄  Configuration files that enhance Cursor AI editor experience with custom rules and behaviors
 - [ascoders/weekly](https://github.com/ascoders/weekly): 前端精读周刊。帮你理解最前沿、实用的技术。
 - [viatsko/awesome-vscode](https://github.com/viatsko/awesome-vscode): 🎨 A curated list of delightful VS Code packages and resources.
@@ -6870,8 +6887,8 @@ Total repositories: 4646
 - [prathimacode-hub/awesome_python_scripts](https://github.com/prathimacode-hub/awesome_python_scripts): 🚀 Curated collection of Awesome Python Scripts which will make you go wow. Dive into this world of 360+ scripts. Feel free to contribute. Show your support by ✨this repository.
 - [kael-odin/awesome-academic-research-skills](https://github.com/kael-odin/awesome-academic-research-skills): 面向中文用户的学术论文与科研 Agent Skill 每日排行榜 · 自动搜索、过滤并排名 GitHub 上的 Claude Code / Codex / OpenCode 科研 Skill 仓库
 - [geiserx/awesome-spain](https://github.com/geiserx/awesome-spain): Una selección de software open source que da soporte específico a España
-- [wh000wh000/awesome-jev-live](https://github.com/wh000wh000/awesome-jev-live): Awesome Jev — evidence-graded index of TypeSafe System One: SDKs, MCP tools, agents, apps and open models. 20 languages, rebuilt every 2 hours.
 - [javedali99/python-resources-for-earth-sciences](https://github.com/javedali99/python-resources-for-earth-sciences): A Curated List of Python Resources for Earth Sciences
+- [wh000wh000/awesome-jev-live](https://github.com/wh000wh000/awesome-jev-live): Awesome Jev — evidence-graded index of TypeSafe System One: SDKs, MCP tools, agents, apps and open models. 20 languages, rebuilt every 2 hours.
 - [zhilizju/awesome-instruction-tuning](https://github.com/zhilizju/awesome-instruction-tuning): A curated list of awesome instruction tuning datasets, models, papers and repositories.
 - [qianlima-lab/awesome-lifelong-llm-agent](https://github.com/qianlima-lab/awesome-lifelong-llm-agent): TPAMI 2026 | This repository collects awesome survey, resource, and paper for lifelong learning LLM agents
 - [tejas1510/hacking-scripts](https://github.com/tejas1510/hacking-scripts): Hacking Scripts contains amazing and awesome scripts written in Python, JavaScript, Java, Nodejs, and more. The main aim of the repository will be to provide utility scripts that might make everyday life easy.
@@ -7181,6 +7198,7 @@ Total repositories: 4646
 - [medusajs/medusa](https://github.com/medusajs/medusa): The world's most flexible commerce platform for agents and developers
 - [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity): A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.
 - [chnapy/pkvault](https://github.com/chnapy/pkvault): Centralized Pokemon storage management & Pokedex app
+- [rabbit-company/passky-server](https://github.com/rabbit-company/passky-server): Server for Passky (password manager)
 - [leon-ai/leon](https://github.com/leon-ai/leon): 🧠 Leon is your open-source personal assistant.
 - [ncarlier/readflow](https://github.com/ncarlier/readflow): readflow is a news-reading (or read-it-later) solution focused on versatility and simplicity.
 - [hasura/graphql-engine](https://github.com/hasura/graphql-engine): Blazing fast, instant realtime GraphQL APIs on all your data with fine grained access control, also trigger webhooks on database events.
@@ -7337,6 +7355,7 @@ Total repositories: 4646
 - [collinbarrett/filterlists](https://github.com/collinbarrett/filterlists): :shield: The independent, comprehensive directory of filter and host lists for advertisements, trackers, malware, and annoyances.
 - [marcelscruz/dev-resources](https://github.com/marcelscruz/dev-resources): A collaborative list of resources for developers
 - [mohebifar/made-in-iran](https://github.com/mohebifar/made-in-iran): A list of cool projects made in Iran
+- [toolsdk-ai/toolsdk-mcp-registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry): MCPSDK.dev(ToolSDK.ai)'s Awesome MCP Servers and Packages Registry and Database with Structured JSON configurations. Supports OAuth2.1, DCR...
 - [avinash201199/awesome-github-repositories](https://github.com/avinash201199/awesome-github-repositories): Collection of Awesome GitHub Repositories
 - [replicraft/remade](https://github.com/replicraft/remade): A community-curated directory for exploring, requesting, and supporting independently recreated software
 - [correia-jpv/fucking-awesome-privacy](https://github.com/correia-jpv/fucking-awesome-privacy): Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS. With repository stars⭐ and forks🍴
@@ -7592,6 +7611,7 @@ Total repositories: 4646
 - [dyokto/y509](https://github.com/dyokto/y509): TUI for X.509 certificate chains: verifies trust, and catches the missing intermediates and bad ordering that break curl but not browsers
 - [n24q02m/skret](https://github.com/n24q02m/skret): Secrets without the server.
 - [abhimanyu003/sttr](https://github.com/abhimanyu003/sttr): cross-platform, cli app to perform various operations on string
+- [emmansun/gmsm](https://github.com/emmansun/gmsm): ShangMi (SM) cipher suites for Go (Go语言商用密码软件)
 - [heymaikol/network-doctor](https://github.com/heymaikol/network-doctor): Network Doctor is a cross-platform network troubleshooting TUI that turns interface, DNS, TCP, TLS, HTTP, proxy, and path-MTU checks into one plain-English diagnosis.
 - [cryptpad/cryptpad](https://github.com/cryptpad/cryptpad): Collaborative office suite, end-to-end encrypted and open-source.
 - [jeremyckahn/chitchatter](https://github.com/jeremyckahn/chitchatter): Secure peer-to-peer chat that is serverless, decentralized, and ephemeral
