@@ -4,20 +4,20 @@ Machine-readable entry points for automated consumers of this dataset.
 
 ## Dataset
 
-- Total repositories: 4654
+- Total repositories: 4659
 - Categories: 55
 - Category groups: 9
-- Total stars: 25,035,459
+- Total stars: 25,061,182
 - Health ARCHIVED: 68
-- Health MAINTAINED: 1932
-- Health SLOW: 374
-- Health STALE: 1719
-- Health UNKNOWN: 561
+- Health MAINTAINED: 1894
+- Health SLOW: 405
+- Health STALE: 1733
+- Health UNKNOWN: 559
 
 ## Categories
 
-- `AI` (515 repositories)
-  - `Agents` (126 repositories)
+- `AI` (516 repositories)
+  - `Agents` (127 repositories)
   - `Audio` (61 repositories)
   - `Computer Vision` (22 repositories)
   - `LLM` (129 repositories)
@@ -30,8 +30,8 @@ Machine-readable entry points for automated consumers of this dataset.
   - `Data Engineering` (89 repositories)
   - `Databases` (338 repositories)
   - `Search` (83 repositories)
-- `Development` (712 repositories)
-  - `CLI` (346 repositories)
+- `Development` (714 repositories)
+  - `CLI` (348 repositories)
   - `Game Development` (42 repositories)
   - `Mobile Development` (69 repositories)
   - `Web Development` (255 repositories)
@@ -50,15 +50,15 @@ Machine-readable entry points for automated consumers of this dataset.
   - `Android` (61 repositories)
   - `Cross-Platform` (19 repositories)
   - `iOS` (48 repositories)
-- `Programming Languages` (4290 repositories)
+- `Programming Languages` (4296 repositories)
   - `C` (63 repositories)
   - `C#` (46 repositories)
   - `C++` (54 repositories)
-  - `Go` (2939 repositories)
+  - `Go` (2943 repositories)
   - `Java` (81 repositories)
   - `JavaScript` (294 repositories)
   - `Kotlin` (14 repositories)
-  - `Python` (367 repositories)
+  - `Python` (369 repositories)
   - `Ruby` (57 repositories)
   - `Rust` (102 repositories)
   - `Swift` (13 repositories)
@@ -84,53 +84,53 @@ Machine-readable entry points for automated consumers of this dataset.
 
 | Repository | Score | Stars | Category | Group |
 |---|---:|---:|---|---|
-| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 61.9 | 216,023 | Audio | AI |
-| [gin-gonic/gin](https://github.com/gin-gonic/gin) | 59.2 | 89,730 | Go | Programming Languages |
-| [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | 58.2 | 81,121 | Web Development | Development |
-| [coder/code-server](https://github.com/coder/code-server) | 58.2 | 80,091 | TypeScript | Programming Languages |
+| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 64.3 | 216,023 | Audio | AI |
+| [ollama/ollama](https://github.com/ollama/ollama) | 64.3 | 190,390 | LLM | AI |
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 64.3 | 127,730 | Docker | Infrastructure |
+| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 64.3 | 123,145 | CLI | Development |
+| [home-assistant/core](https://github.com/home-assistant/core) | 63.7 | 92,923 | Python | Programming Languages |
+| [gin-gonic/gin](https://github.com/gin-gonic/gin) | 62.8 | 89,730 | Go | Programming Languages |
+| [awesomedata/awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) | 62.8 | 80,985 | Uncategorized | Uncategorized |
+| [ocornut/imgui](https://github.com/ocornut/imgui) | 62.5 | 77,505 | Game Development | Development |
+| [apache/superset](https://github.com/apache/superset) | 62.4 | 75,978 | Analytics | Data |
+| [danielmiessler/seclists](https://github.com/danielmiessler/seclists) | 62.3 | 75,365 | AppSec | Security |
+| [moby/moby](https://github.com/moby/moby) | 62.1 | 72,389 | Docker | Infrastructure |
+| [prometheus/prometheus](https://github.com/prometheus/prometheus) | 61.8 | 68,394 | Databases | Data |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 61.7 | 85,027 | NLP | AI |
+| [coder/code-server](https://github.com/coder/code-server) | 60.9 | 80,091 | TypeScript | Programming Languages |
+| [tryghost/ghost](https://github.com/tryghost/ghost) | 60.8 | 56,050 | JavaScript | Programming Languages |
+| [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | 60.6 | 81,121 | Web Development | Development |
+| [mintplex-labs/anything-llm](https://github.com/mintplex-labs/anything-llm) | 60.6 | 69,312 | Agents | AI |
+| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 60.5 | 161,251 | LLM | AI |
+| [immich-app/immich](https://github.com/immich-app/immich) | 60.5 | 121,616 | Mobile Development | Development |
+| [etcd-io/etcd](https://github.com/etcd-io/etcd) | 60.5 | 52,742 | Databases | Data |
+| [librechat-ai/librechat](https://github.com/librechat-ai/librechat) | 60.1 | 48,282 | Agents | AI |
+| [apache/airflow](https://github.com/apache/airflow) | 60.1 | 47,953 | Machine Learning | AI |
+| [stirling-tools/stirling-pdf](https://github.com/stirling-tools/stirling-pdf) | 60.0 | 99,019 | Computer Vision | AI |
+| [go-gitea/gitea](https://github.com/go-gitea/gitea) | 59.6 | 59,667 | Web Development | Development |
+| [traefik/traefik](https://github.com/traefik/traefik) | 59.4 | 65,986 | Cloud | Infrastructure |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 59.4 | 59,522 | Agents | AI |
+| [junegunn/fzf](https://github.com/junegunn/fzf) | 59.1 | 84,918 | CLI | Development |
+| [umami-software/umami](https://github.com/umami-software/umami) | 58.9 | 40,850 | Analytics | Data |
+| [usememos/memos](https://github.com/usememos/memos) | 58.6 | 65,131 | Databases | Data |
+| [appwrite/appwrite](https://github.com/appwrite/appwrite) | 58.6 | 58,966 | Web Development | Development |
+| [syncthing/syncthing](https://github.com/syncthing/syncthing) | 58.5 | 91,762 | Go | Programming Languages |
+| [juspay/hyperswitch](https://github.com/juspay/hyperswitch) | 58.5 | 46,915 | NLP | AI |
+| [strapi/strapi](https://github.com/strapi/strapi) | 58.4 | 73,631 | Databases | Data |
+| [zulip/zulip](https://github.com/zulip/zulip) | 58.4 | 26,457 | Web Development | Development |
+| [nginx/nginx](https://github.com/nginx/nginx) | 58.2 | 34,513 | C | Programming Languages |
+| [skylot/jadx](https://github.com/skylot/jadx) | 58.1 | 52,369 | Android | Mobile |
+| [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) | 57.9 | 51,502 | Go | Programming Languages |
+| [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) | 57.7 | 30,439 | Linux | Infrastructure |
+| [diygod/rsshub](https://github.com/diygod/rsshub) | 57.6 | 47,695 | TypeScript | Programming Languages |
+| [twentyhq/twenty](https://github.com/twentyhq/twenty) | 57.5 | 62,321 | Web Development | Development |
 | [caddyserver/caddy](https://github.com/caddyserver/caddy) | 57.4 | 80,169 | Go | Programming Languages |
-| [nginx/nginx](https://github.com/nginx/nginx) | 57.3 | 34,513 | C | Programming Languages |
-| [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) | 57.0 | 46,662 | Agents | AI |
-| [lissy93/web-check](https://github.com/lissy93/web-check) | 56.0 | 35,832 | TypeScript | Programming Languages |
-| [ossrs/srs](https://github.com/ossrs/srs) | 56.0 | 29,513 | Audio | AI |
-| [syncthing/syncthing](https://github.com/syncthing/syncthing) | 55.8 | 91,762 | Go | Programming Languages |
-| [kong/kong](https://github.com/kong/kong) | 55.6 | 44,496 | LLM | AI |
-| [skylot/jadx](https://github.com/skylot/jadx) | 55.4 | 52,369 | Android | Mobile |
-| [gogs/gogs](https://github.com/gogs/gogs) | 54.8 | 48,049 | Agents | AI |
-| [appflowy-io/appflowy](https://github.com/appflowy-io/appflowy) | 54.5 | 80,544 | Cross-Platform | Mobile |
-| [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) | 54.5 | 72,740 | Docker | Infrastructure |
-| [kubernetes/minikube](https://github.com/kubernetes/minikube) | 53.8 | 32,307 | Docker | Infrastructure |
-| [labstack/echo](https://github.com/labstack/echo) | 53.2 | 32,925 | Go | Programming Languages |
-| [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | 53.1 | 19,806 | CLI | Development |
-| [mobsf/mobile-security-framework-mobsf](https://github.com/mobsf/mobile-security-framework-mobsf) | 52.7 | 22,534 | Mobile Development | Development |
-| [flannel-io/flannel](https://github.com/flannel-io/flannel) | 52.7 | 9,580 | Docker | Infrastructure |
-| [stefanprodan/podinfo](https://github.com/stefanprodan/podinfo) | 52.7 | 6,062 | DevOps | Infrastructure |
-| [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | 52.6 | 60,586 | Web Development | Development |
-| [colinhacks/zod](https://github.com/colinhacks/zod) | 52.6 | 44,576 | LLM | AI |
-| [casdoor/casdoor](https://github.com/casdoor/casdoor) | 52.6 | 15,110 | Agents | AI |
-| [spf13/cobra](https://github.com/spf13/cobra) | 52.5 | 44,966 | CLI | Development |
-| [go-gorm/gorm](https://github.com/go-gorm/gorm) | 52.5 | 40,030 | Go | Programming Languages |
-| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 52.4 | 123,145 | CLI | Development |
-| [go-vgo/robotgo](https://github.com/go-vgo/robotgo) | 52.4 | 10,918 | Robotics | AI |
-| [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) | 52.3 | 62,792 | CLI | Development |
-| [hakimel/reveal.js](https://github.com/hakimel/reveal.js) | 52.0 | 72,778 | JavaScript | Programming Languages |
-| [itzcrazykns/vane](https://github.com/itzcrazykns/vane) | 51.9 | 38,556 | Agents | AI |
-| [derailed/k9s](https://github.com/derailed/k9s) | 51.9 | 35,246 | Kubernetes | Infrastructure |
-| [nginxproxymanager/nginx-proxy-manager](https://github.com/nginxproxymanager/nginx-proxy-manager) | 51.9 | 35,058 | Docker | Infrastructure |
-| [tendermint/tendermint](https://github.com/tendermint/tendermint) | 51.9 | 5,868 | Go | Programming Languages |
-| [wagoodman/dive](https://github.com/wagoodman/dive) | 51.8 | 54,809 | CLI | Development |
-| [m1k1o/neko](https://github.com/m1k1o/neko) | 51.7 | 22,820 | Data Engineering | Data |
-| [healthchecks/healthchecks](https://github.com/healthchecks/healthchecks) | 51.7 | 10,624 | DevOps | Infrastructure |
-| [arendst/tasmota](https://github.com/arendst/tasmota) | 51.6 | 25,087 | C | Programming Languages |
-| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 51.5 | 127,730 | Docker | Infrastructure |
-| [calcom/cal.diy](https://github.com/calcom/cal.diy) | 51.5 | 50,900 | Web Development | Development |
-| [spf13/viper](https://github.com/spf13/viper) | 51.4 | 30,615 | Go | Programming Languages |
-| [puerkitobio/goquery](https://github.com/puerkitobio/goquery) | 51.4 | 15,003 | Go | Programming Languages |
-| [six2dez/reconftw](https://github.com/six2dez/reconftw) | 51.4 | 8,472 | CLI | Development |
-| [allinurl/goaccess](https://github.com/allinurl/goaccess) | 51.3 | 21,217 | Analytics | Data |
-| [tidwall/gjson](https://github.com/tidwall/gjson) | 51.3 | 15,584 | Go | Programming Languages |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 51.2 | 85,027 | NLP | AI |
-| [dutchcoders/transfer.sh](https://github.com/dutchcoders/transfer.sh) | 51.2 | 15,912 | Docker | Infrastructure |
-| [yourls/yourls](https://github.com/yourls/yourls) | 51.2 | 12,327 | Uncategorized | Uncategorized |
-| [j3ssie/osmedeus](https://github.com/j3ssie/osmedeus) | 51.2 | 6,699 | Agents | AI |
-| [samugit83/redamon](https://github.com/samugit83/redamon) | 51.2 | 3,775 | Agents | AI |
+| [pingcap/tidb](https://github.com/pingcap/tidb) | 57.4 | 40,841 | Agents | AI |
+| [mudler/localai](https://github.com/mudler/localai) | 57.2 | 50,907 | Audio | AI |
+| [gogs/gogs](https://github.com/gogs/gogs) | 57.2 | 48,049 | Agents | AI |
+| [frappe/erpnext](https://github.com/frappe/erpnext) | 57.2 | 42,215 | Linux | Infrastructure |
+| [odoo/odoo](https://github.com/odoo/odoo) | 57.1 | 56,531 | Python | Programming Languages |
+| [discourse/discourse](https://github.com/discourse/discourse) | 57.1 | 48,201 | JavaScript | Programming Languages |
+| [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) | 57.1 | 46,662 | Agents | AI |
+| [halo-dev/halo](https://github.com/halo-dev/halo) | 57.1 | 40,706 | Java | Programming Languages |
+| [makeplane/plane](https://github.com/makeplane/plane) | 57.0 | 64,318 | Web Development | Development |
