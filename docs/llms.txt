@@ -2,9 +2,9 @@
 
 > Curated index of awesome GitHub repositories for the NRE Lab knowledge base.
 
-Generated: 2026-12-21T09:59:42Z
+Generated: 2026-12-22T09:43:34Z
 
-Total repositories: 4659
+Total repositories: 4662
 
 ## AI
 
@@ -100,11 +100,12 @@ Total repositories: 4659
 - [tushariitr-19/assay](https://github.com/tushariitr-19/assay): Framework-agnostic evaluation harness for Go — test your MCP servers and AI agents with scored, CI-ready checks.
 - [voxray-ai/voxray](https://github.com/voxray-ai/voxray): Open-source real-time Voice AI infrastructure in Go. Stream audio via WebRTC or WebSocket, connect STT → LLM → TTS pipelines, and build scalable voice agents and conversational AI applications.
 - [tamish560/mcprobe](https://github.com/tamish560/mcprobe): Security scanner and introspection tool for MCP servers. Connect, inspect, detect injection patterns, find tool shadowing, baseline for drift. Single binary, zero dependencies, Go stdlib only.
+- [donaldmurillo/gofastr](https://github.com/donaldmurillo/gofastr): The framework that doesn't get in the way of you or your agents.
 - [smallnest/langgraphgo](https://github.com/smallnest/langgraphgo): 功能那么强大，代码如此简单
 - [corecode/dma](https://github.com/corecode/dma): The DragonFly Mail Agent, a small Mail Transport Agent (MTA), designed for home and office use.
 - [thedaviddias/front-end-checklist](https://github.com/thedaviddias/front-end-checklist): 🗂 The essential checklist for modern web development, for humans and AI agents
 - [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code): A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins
-- [voltagent/awesome-openclaw-skills](https://github.com/voltagent/awesome-openclaw-skills): The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞
+- [voltagent/awesome-openclaw-skills](https://github.com/voltagent/awesome-openclaw-skills): A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. 🦞
 - [github/awesome-copilot](https://github.com/github/awesome-copilot): Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
 - [voltagent/claude-code-skills](https://github.com/voltagent/claude-code-skills): Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.
 - [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents): A list of AI autonomous agents
@@ -947,6 +948,7 @@ Total repositories: 4659
 - [shpota/goxygen](https://github.com/shpota/goxygen): Generate a modern Web project with Go and Angular, React, or Vue in seconds 🎲
 - [dullage/flatnotes](https://github.com/dullage/flatnotes): A self-hosted, database-less note taking web app that utilises a flat folder of markdown files for storage.
 - [francoliberali/cql](https://github.com/francoliberali/cql): CQL: Compiled Query Language
+- [andrea-cavallo/adomnia](https://github.com/andrea-cavallo/adomnia): Local-first desktop multi IDE with API workspace, debugger, Postgres/Mongo/Redis, Kafka, Docker, and built-in MCP server. MIT, no cloud, no telemetry.
 - [nalgeon/redka](https://github.com/nalgeon/redka): Redis re-implemented with SQL
 - [didi/gendry](https://github.com/didi/gendry): a golang library for sql builder
 - [cch123/elasticsql](https://github.com/cch123/elasticsql): convert sql to elasticsearch DSL in golang(go)
@@ -2034,6 +2036,7 @@ Total repositories: 4659
 - [minio/mc](https://github.com/minio/mc): Unix like utilities for object store
 - [tibcosoftware/flogo](https://github.com/tibcosoftware/flogo): Project Flogo is an open source ecosystem of opinionated  event-driven capabilities to simplify building efficient & modern serverless functions, microservices & edge apps.
 - [go-eagle/eagle](https://github.com/go-eagle/eagle): 🦅 A Go framework for the API or Microservice
+- [andrea-cavallo/adomnia](https://github.com/andrea-cavallo/adomnia): Local-first desktop multi IDE with API workspace, debugger, Postgres/Mongo/Redis, Kafka, Docker, and built-in MCP server. MIT, no cloud, no telemetry.
 - [unionj-cloud/go-doudou](https://github.com/unionj-cloud/go-doudou): go-doudou（doudou pronounce /dəudəu/）is OpenAPI 3.0 (for REST) spec and Protobuf v3 (for grpc) based lightweight microservice framework. It supports monolith service application as well.
 - [gocircuit/circuit](https://github.com/gocircuit/circuit): Circuit: Dynamic cloud orchestration http://gocircuit.org
 - [rhnvrm/simples3](https://github.com/rhnvrm/simples3): Simple no frills AWS S3 Golang Library using REST with V4 Signing (without AWS Go SDK)
@@ -2385,6 +2388,7 @@ Total repositories: 4659
 - [jonschoning/espial](https://github.com/jonschoning/espial): Espial is an open-source, web-based bookmarking server.
 - [importantimport/hatsu](https://github.com/importantimport/hatsu): 🩵 Self-hosted & Fully-automated ActivityPub Bridge for Static Sites.
 - [nskondratev/socks5-proxy-server](https://github.com/nskondratev/socks5-proxy-server): SOCKS5 proxy server
+- [andrea-cavallo/adomnia](https://github.com/andrea-cavallo/adomnia): Local-first desktop multi IDE with API workspace, debugger, Postgres/Mongo/Redis, Kafka, Docker, and built-in MCP server. MIT, no cloud, no telemetry.
 - [otiai10/ocrserver](https://github.com/otiai10/ocrserver): A simple OCR API server, seriously easy to be deployed by Docker, on Heroku as well
 - [bleenco/abstruse](https://github.com/bleenco/abstruse): Abstruse is a free and open-source CI/CD platform that tests your models and code.
 - [orlangure/gnomock](https://github.com/orlangure/gnomock): Test your code without writing mocks with ephemeral Docker containers 📦 Setup popular services with just a couple lines of code ⏱️ No bash, no yaml, only code 💻
@@ -2860,6 +2864,7 @@ Total repositories: 4659
 - [blind-oracle/nginx-prometheus](https://github.com/blind-oracle/nginx-prometheus): Turn Nginx logs into Prometheus metrics
 - [donomii/powerlock](https://github.com/donomii/powerlock): Named FIFO Go locks with context cancellation, bounded queues, watchdog diagnostics, pprof, and Prometheus metrics.
 - [mutasem-mk4/gspy](https://github.com/mutasem-mk4/gspy): Advanced eBPF-driven Digital Forensics and Incident Response (DFIR) framework for live Golang malware analysis, threat hunting, and observability.
+- [andrea-cavallo/adomnia](https://github.com/andrea-cavallo/adomnia): Local-first desktop multi IDE with API workspace, debugger, Postgres/Mongo/Redis, Kafka, Docker, and built-in MCP server. MIT, no cloud, no telemetry.
 - [litlyx/litlyx](https://github.com/litlyx/litlyx): Powerful Analytics Solution. Setup in 30 seconds. Display all your data on a Simple, AI-powered dashboard. Fully self-hostable and GDPR compliant. Alternative to Google Analytics, MixPanel, Plausible, Umami & Matomo.
 - [git-time-metric/gtm](https://github.com/git-time-metric/gtm): Simple, seamless, lightweight time tracking for Git
 - [rogerwelin/cassowary](https://github.com/rogerwelin/cassowary): :rocket: Modern cross-platform HTTP load-testing tool written in Go
@@ -4653,6 +4658,7 @@ Total repositories: 4659
 - [linkedin/goavro](https://github.com/linkedin/goavro): Goavro is a library that encodes and decodes Avro data.
 - [go-playground/webhooks](https://github.com/go-playground/webhooks): :fishing_pole_and_fish: Webhook receiver for GitHub, Bitbucket, GitLab, Gogs
 - [mattbaird/elastigo](https://github.com/mattbaird/elastigo): A Go (golang) based Elasticsearch client library.
+- [andrea-cavallo/adomnia](https://github.com/andrea-cavallo/adomnia): Local-first desktop multi IDE with API workspace, debugger, Postgres/Mongo/Redis, Kafka, Docker, and built-in MCP server. MIT, no cloud, no telemetry.
 - [uber-go/mock](https://github.com/uber-go/mock): GoMock is a mocking framework for the Go programming language.
 - [victoriametrics/fastcache](https://github.com/victoriametrics/fastcache): Fast thread-safe inmemory cache for big number of entries in Go. Minimizes GC overhead
 - [h2non/filetype](https://github.com/h2non/filetype): Fast, dependency-free Go package to infer binary file types based on the magic numbers header signature
@@ -5895,6 +5901,7 @@ Total repositories: 4659
 - [gotk3/gotk3](https://github.com/gotk3/gotk3): Go bindings for GTK3
 - [alecthomas/go_serialization_benchmarks](https://github.com/alecthomas/go_serialization_benchmarks): Benchmarks of Go serialization methods
 - [mozillazg/go-pinyin](https://github.com/mozillazg/go-pinyin): 汉字转拼音
+- [donaldmurillo/gofastr](https://github.com/donaldmurillo/gofastr): The framework that doesn't get in the way of you or your agents.
 - [fogleman/ln](https://github.com/fogleman/ln): 3D line art engine.
 - [yourselfhosted/slash](https://github.com/yourselfhosted/slash): An open source, self-hosted platform for sharing and managing your most frequently used links. Easily create customizable, human-readable shortcuts to streamline your link management.
 - [haxpax/gosms](https://github.com/haxpax/gosms): :mailbox_closed: Your own local SMS gateway in Go
@@ -8155,6 +8162,7 @@ Total repositories: 4659
 - [realmtai/awesome-awesome-awesome](https://github.com/realmtai/awesome-awesome-awesome): Awesome list of repositories of awesome lists 🤷‍♀️
 - [corranwebster/scipy-sprints-2014](https://github.com/corranwebster/scipy-sprints-2014): An awesome repository for learning how to sprint
 - [chiranjivmalla/talent-for-hire](https://github.com/chiranjivmalla/talent-for-hire): A repository for storing a list of awesome folks looking for their next engineering gig. If you have been impacted by COVID layoffs, or just job searching in these hard times, send a PR to include you
+- [gfranco008/awesome-opendata](https://github.com/gfranco008/awesome-opendata): A curated list of awesome opendata repositories.
 
 ## Web3
 

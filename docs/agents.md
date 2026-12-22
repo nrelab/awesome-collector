@@ -4,20 +4,20 @@ Machine-readable entry points for automated consumers of this dataset.
 
 ## Dataset
 
-- Total repositories: 4659
+- Total repositories: 4662
 - Categories: 55
 - Category groups: 9
-- Total stars: 25,061,182
+- Total stars: 25,066,044
 - Health ARCHIVED: 68
-- Health MAINTAINED: 1894
+- Health MAINTAINED: 1896
 - Health SLOW: 405
 - Health STALE: 1733
-- Health UNKNOWN: 559
+- Health UNKNOWN: 560
 
 ## Categories
 
-- `AI` (516 repositories)
-  - `Agents` (127 repositories)
+- `AI` (517 repositories)
+  - `Agents` (128 repositories)
   - `Audio` (61 repositories)
   - `Computer Vision` (22 repositories)
   - `LLM` (129 repositories)
@@ -25,36 +25,36 @@ Machine-readable entry points for automated consumers of this dataset.
   - `NLP` (26 repositories)
   - `RAG` (31 repositories)
   - `Robotics` (8 repositories)
-- `Data` (586 repositories)
+- `Data` (587 repositories)
   - `Analytics` (76 repositories)
   - `Data Engineering` (89 repositories)
-  - `Databases` (338 repositories)
+  - `Databases` (339 repositories)
   - `Search` (83 repositories)
 - `Development` (714 repositories)
   - `CLI` (348 repositories)
   - `Game Development` (42 repositories)
   - `Mobile Development` (69 repositories)
   - `Web Development` (255 repositories)
-- `Infrastructure` (991 repositories)
+- `Infrastructure` (994 repositories)
   - `CI/CD` (47 repositories)
-  - `Cloud` (145 repositories)
+  - `Cloud` (146 repositories)
   - `DevOps` (92 repositories)
-  - `Docker` (254 repositories)
+  - `Docker` (255 repositories)
   - `Kubernetes` (84 repositories)
   - `Linux` (125 repositories)
   - `Logging` (71 repositories)
   - `Monitoring` (83 repositories)
-  - `Observability` (77 repositories)
+  - `Observability` (78 repositories)
   - `Terraform` (13 repositories)
 - `Mobile` (128 repositories)
   - `Android` (61 repositories)
   - `Cross-Platform` (19 repositories)
   - `iOS` (48 repositories)
-- `Programming Languages` (4296 repositories)
+- `Programming Languages` (4298 repositories)
   - `C` (63 repositories)
   - `C#` (46 repositories)
   - `C++` (54 repositories)
-  - `Go` (2943 repositories)
+  - `Go` (2945 repositories)
   - `Java` (81 repositories)
   - `JavaScript` (294 repositories)
   - `Kotlin` (14 repositories)
@@ -73,7 +73,7 @@ Machine-readable entry points for automated consumers of this dataset.
   - `Pentesting` (60 repositories)
   - `Supply Chain` (6 repositories)
   - `Threat Intelligence` (28 repositories)
-- `Uncategorized` (356 repositories)
+- `Uncategorized` (357 repositories)
 - `Web3` (61 repositories)
   - `Blockchain` (48 repositories)
   - `DeFi` (5 repositories)
